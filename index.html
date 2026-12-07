@@ -8,10 +8,10 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Google Fonts: Plus Jakarta Sans + Cormorant Garamond, Playfair Display, Cinzel & Great Vibes -->
+    <!-- Google Fonts: Plus Jakarta Sans + Cormorant Garamond, Playfair Display, Cinzel, Great Vibes & Caveat -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -23,9 +23,11 @@
                     colors: {
                         aiBlue: '#0066FF',
                         deepBlue: '#0A1F7A',
-                        midnightNavy: '#040D3A',
+                        midnightNavy: '#070E2E',
                         techPurple: '#7A3BFF',
                         cyanGlow: '#00E6FF',
+                        warmAmber: '#F5C482',
+                        warmRose: '#F3B4B8',
                         lightNeutral: '#F8FAFF'
                     },
                     fontFamily: {
@@ -33,6 +35,7 @@
                         serif: ['"Cormorant Garamond"', 'serif'],
                         playfair: ['"Playfair Display"', 'serif'],
                         script: ['"Great Vibes"', 'cursive'],
+                        hand: ['"Caveat"', 'cursive'],
                         display: ['"Cinzel"', 'serif']
                     }
                 }
@@ -42,7 +45,7 @@
 
     <style>
         /* =====================================================================
-           1. JALANINAI OFFICIAL COLOR SYSTEM & DEEP BLUE ATMOSPHERIC BACKDROP
+           1. SWEETER WARMER MULTI-TONE BACKDROP & BRAND ACCENTS
         ====================================================================== */
         html {
             scroll-behavior: smooth;
@@ -50,149 +53,123 @@
         }
 
         body {
-            background-color: #040D3A;
+            background-color: #070E2E;
             color: #F8FAFF;
             font-family: 'Plus Jakarta Sans', sans-serif;
             overflow-x: hidden;
             -webkit-tap-highlight-color: transparent;
         }
 
-        .jalanin-backdrop {
+        .jalanin-warm-backdrop {
             background:
-                radial-gradient(ellipse 75% 45% at 12% 8%, rgba(0, 230, 255, 0.18) 0%, transparent 62%),
-                radial-gradient(ellipse 75% 45% at 88% 18%, rgba(122, 59, 255, 0.24) 0%, transparent 64%),
-                radial-gradient(ellipse 80% 50% at 22% 52%, rgba(0, 102, 255, 0.22) 0%, transparent 66%),
-                radial-gradient(ellipse 75% 45% at 84% 78%, rgba(0, 230, 255, 0.14) 0%, transparent 62%),
+                radial-gradient(ellipse 80% 48% at 14% 10%, rgba(245, 196, 130, 0.22) 0%, transparent 62%),
+                radial-gradient(ellipse 78% 50% at 88% 16%, rgba(243, 180, 184, 0.20) 0%, transparent 64%),
+                radial-gradient(ellipse 82% 52% at 24% 52%, rgba(122, 59, 255, 0.18) 0%, transparent 66%),
+                radial-gradient(ellipse 76% 48% at 84% 78%, rgba(0, 230, 255, 0.14) 0%, transparent 62%),
                 linear-gradient(
                     180deg,
-                    #0A1F7A 0%,
-                    #061452 30%,
-                    #040D3A 62%,
-                    #07175C 85%,
-                    #030929 100%
+                    #181A4A 0%,
+                    #12153E 28%,
+                    #0B1236 62%,
+                    #151742 86%,
+                    #070D28 100%
                 );
         }
 
         .tech-grid-pattern {
             background-image:
-                linear-gradient(to right, rgba(0, 230, 255, 0.04) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(0, 230, 255, 0.04) 1px, transparent 1px);
-            background-size: 40px 40px;
+                linear-gradient(to right, rgba(245, 196, 130, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(243, 180, 184, 0.04) 1px, transparent 1px);
+            background-size: 44px 44px;
         }
 
         /* =====================================================================
-           2. LANDING PAGE FROSTED GLASSMORPHISM CARDS
+           2. CLEARER ~14% TRANSLUCENT FROSTED GLASSMORPHISM CARDS
         ====================================================================== */
         .ai-glass-card {
             position: relative;
             background:
-                linear-gradient(135deg, rgba(0, 230, 255, 0.05) 0%, rgba(122, 59, 255, 0.05) 100%),
-                linear-gradient(
-                    145deg,
-                    rgba(10, 31, 122, 0.82) 0%,
-                    rgba(6, 19, 77, 0.88) 55%,
-                    rgba(4, 13, 58, 0.91) 100%
-                );
-            backdrop-filter: blur(26px) saturate(145%);
-            -webkit-backdrop-filter: blur(26px) saturate(145%);
-            border: 1px solid rgba(0, 230, 255, 0.25);
+                linear-gradient(135deg, rgba(245, 196, 130, 0.07) 0%, rgba(243, 180, 184, 0.06) 50%, rgba(122, 59, 255, 0.06) 100%),
+                rgba(13, 21, 58, 0.15);
+            backdrop-filter: blur(14px) saturate(135%);
+            -webkit-backdrop-filter: blur(14px) saturate(135%);
+            border: 1px solid rgba(255, 245, 232, 0.20);
             box-shadow:
-                0 24px 54px rgba(2, 6, 28, 0.68),
-                0 0 28px rgba(0, 102, 255, 0.12),
-                inset 0 1px 0 rgba(248, 250, 255, 0.22);
-        }
-
-        .ai-glass-card::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            border-radius: inherit;
-            padding: 1px;
-            background: linear-gradient(
-                135deg,
-                rgba(0, 230, 255, 0.45) 0%,
-                rgba(0, 102, 255, 0.25) 45%,
-                rgba(122, 59, 255, 0.42) 80%,
-                rgba(0, 230, 255, 0.35) 100%
-            );
-            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-            -webkit-mask-composite: xor;
-            mask-composite: exclude;
-            pointer-events: none;
+                0 20px 44px rgba(3, 6, 22, 0.42),
+                inset 0 1px 0 rgba(255, 250, 242, 0.24);
         }
 
         .ai-glass-card-featured {
             position: relative;
             background:
-                linear-gradient(145deg, rgba(0, 230, 255, 0.10) 0%, rgba(122, 59, 255, 0.14) 100%),
-                linear-gradient(160deg, rgba(13, 40, 150, 0.88) 0%, rgba(7, 21, 88, 0.93) 100%);
-            backdrop-filter: blur(28px) saturate(155%);
-            -webkit-backdrop-filter: blur(28px) saturate(155%);
-            border: 1.5px solid rgba(0, 230, 255, 0.68);
+                linear-gradient(145deg, rgba(245, 196, 130, 0.12) 0%, rgba(243, 180, 184, 0.10) 55%, rgba(0, 230, 255, 0.08) 100%),
+                rgba(18, 28, 76, 0.16);
+            backdrop-filter: blur(16px) saturate(145%);
+            -webkit-backdrop-filter: blur(16px) saturate(145%);
+            border: 1.5px solid rgba(245, 196, 130, 0.52);
             box-shadow:
-                0 28px 60px rgba(2, 6, 28, 0.75),
-                0 0 36px rgba(0, 230, 255, 0.22),
-                0 0 48px rgba(122, 59, 255, 0.20),
-                inset 0 1.5px 0 rgba(248, 250, 255, 0.40);
+                0 24px 52px rgba(3, 6, 22, 0.48),
+                0 0 28px rgba(245, 196, 130, 0.16),
+                inset 0 1.5px 0 rgba(255, 252, 246, 0.34);
         }
 
         .ai-glass-pill {
-            background: linear-gradient(135deg, rgba(10, 31, 122, 0.84) 0%, rgba(4, 13, 58, 0.90) 100%);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border: 1px solid rgba(0, 230, 255, 0.30);
-            box-shadow: 0 6px 18px rgba(2, 6, 28, 0.45), inset 0 1px 0 rgba(248, 250, 255, 0.20);
+            background: rgba(16, 24, 66, 0.16);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 245, 232, 0.24);
+            box-shadow: 0 6px 16px rgba(3, 6, 22, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.20);
         }
 
         .ai-input {
-            background: rgba(4, 13, 58, 0.88);
-            border: 1px solid rgba(0, 230, 255, 0.32);
+            background: rgba(7, 13, 40, 0.36);
+            border: 1px solid rgba(255, 245, 232, 0.26);
             color: #F8FAFF;
             transition: all 0.25s ease;
         }
 
         .ai-input:focus {
             outline: none;
-            border-color: #00E6FF;
-            box-shadow: 0 0 0 3px rgba(0, 230, 255, 0.20);
+            border-color: #F5C482;
+            box-shadow: 0 0 0 3px rgba(245, 196, 130, 0.22);
         }
 
-        .text-jalanin-gradient {
-            background: linear-gradient(120deg, #F8FAFF 0%, #00E6FF 45%, #B892FF 88%, #F8FAFF 100%);
+        .text-jalanin-warm-gradient {
+            background: linear-gradient(120deg, #FFFDF9 0%, #F5C482 42%, #F3B4B8 74%, #00E6FF 100%);
             color: transparent;
             -webkit-background-clip: text;
             background-clip: text;
         }
 
         .btn-jalanin-primary {
-            background: linear-gradient(135deg, #00E6FF 0%, #0066FF 52%, #7A3BFF 100%);
-            color: #F8FAFF;
-            border: 1px solid rgba(248, 250, 255, 0.45);
+            background: linear-gradient(135deg, #F5C482 0%, #E08E79 48%, #0066FF 100%);
+            color: #09102E;
+            border: 1px solid rgba(255, 252, 245, 0.55);
             box-shadow:
-                0 12px 28px rgba(0, 102, 255, 0.38),
-                0 0 22px rgba(0, 230, 255, 0.26),
-                inset 0 1.5px 0 rgba(248, 250, 255, 0.55);
+                0 12px 28px rgba(0, 102, 255, 0.28),
+                0 0 22px rgba(245, 196, 130, 0.28),
+                inset 0 1.5px 0 rgba(255, 255, 255, 0.65);
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
         .btn-jalanin-primary:hover {
             transform: translateY(-2px);
             box-shadow:
-                0 16px 34px rgba(0, 102, 255, 0.50),
-                0 0 30px rgba(0, 230, 255, 0.40);
+                0 16px 34px rgba(0, 102, 255, 0.38),
+                0 0 28px rgba(245, 196, 130, 0.42);
         }
 
         .btn-whatsapp-ai {
             background: linear-gradient(135deg, #16A34A 0%, #0D7A38 100%);
             color: #F8FAFF;
             border: 1px solid rgba(187, 247, 208, 0.48);
-            box-shadow: 0 12px 26px rgba(4, 38, 20, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+            box-shadow: 0 12px 26px rgba(4, 38, 20, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.28);
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
         .btn-whatsapp-ai:hover {
             transform: translateY(-2px);
-            box-shadow: 0 16px 32px rgba(4, 38, 20, 0.65), 0 0 24px rgba(34, 197, 94, 0.35);
+            box-shadow: 0 16px 32px rgba(4, 38, 20, 0.58), 0 0 22px rgba(34, 197, 94, 0.32);
         }
 
         /* Seamless blend for JalaninAI PNG logo with transparent container */
@@ -202,22 +179,22 @@
         }
 
         /* =====================================================================
-           3. STUDIO THEME CARDS (4x2) & SPLIT-TONE SWATCHES (8 COLORS)
+           3. STUDIO THEME CARDS (4x2), SPLIT-TONE SWATCHES & FONT SELECTOR
         ====================================================================== */
         .theme-tile-card {
-            background: rgba(4, 13, 58, 0.80);
-            border: 1px solid rgba(0, 230, 255, 0.20);
+            background: rgba(11, 18, 52, 0.22);
+            border: 1px solid rgba(255, 245, 232, 0.18);
             transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
         }
         .theme-tile-card:hover {
             transform: translateY(-2px);
-            border-color: rgba(0, 230, 255, 0.58);
-            background: rgba(10, 31, 122, 0.86);
+            border-color: rgba(245, 196, 130, 0.58);
+            background: rgba(22, 32, 82, 0.28);
         }
         .theme-tile-card.active-tile {
-            border: 1.5px solid #00E6FF;
-            background: linear-gradient(145deg, rgba(0, 102, 255, 0.36), rgba(122, 59, 255, 0.36));
-            box-shadow: 0 10px 24px rgba(2, 6, 28, 0.55), 0 0 20px rgba(0, 230, 255, 0.32);
+            border: 1.5px solid #F5C482;
+            background: linear-gradient(145deg, rgba(245, 196, 130, 0.22), rgba(243, 180, 184, 0.16), rgba(0, 102, 255, 0.22));
+            box-shadow: 0 10px 24px rgba(3, 6, 22, 0.42), 0 0 18px rgba(245, 196, 130, 0.26);
         }
 
         .swatch-circle-btn {
@@ -233,34 +210,44 @@
             transition: all 0.25s ease;
         }
         .swatch-circle-btn.active-swatch .swatch-ring {
-            border-color: #00E6FF;
-            box-shadow: 0 0 16px rgba(0, 230, 255, 0.58);
+            border-color: #F5C482;
+            box-shadow: 0 0 16px rgba(245, 196, 130, 0.55);
             transform: scale(1.06);
         }
 
+        .font-chip-btn {
+            background: rgba(11, 18, 52, 0.20);
+            border: 1px solid rgba(255, 245, 232, 0.20);
+            transition: all 0.22s ease;
+        }
+        .font-chip-btn.active-font {
+            border-color: #F5C482;
+            background: rgba(245, 196, 130, 0.22);
+            color: #FFFDF8;
+            box-shadow: 0 0 14px rgba(245, 196, 130, 0.22);
+        }
+
         /* =====================================================================
-           4. LUMINOUS TRANSLUCENT FROSTED GLASS INSIDE IPHONE MOCKUP
-              (~20% translucent fill with subtle blur)
+           4. CLEAR ~14% TRANSLUCENT FROSTED GLASS INSIDE IPHONE MOCKUP
         ====================================================================== */
         .preview-glass-box {
-            backdrop-filter: blur(10px) saturate(130%);
-            -webkit-backdrop-filter: blur(10px) saturate(130%);
+            backdrop-filter: blur(9px) saturate(125%);
+            -webkit-backdrop-filter: blur(9px) saturate(125%);
             box-shadow:
-                0 10px 24px rgba(0, 0, 0, 0.14),
-                inset 0 1px 0 rgba(255, 255, 255, 0.28);
+                0 8px 20px rgba(0, 0, 0, 0.12),
+                inset 0 1px 0 rgba(255, 255, 255, 0.26);
             transition: all 0.35s ease;
         }
 
         .mini-wish-item {
-            background: rgba(255, 255, 255, 0.20);
-            border: 1px solid rgba(255, 255, 255, 0.26);
-            backdrop-filter: blur(10px) saturate(130%);
-            -webkit-backdrop-filter: blur(10px) saturate(130%);
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            backdrop-filter: blur(8px) saturate(125%);
+            -webkit-backdrop-filter: blur(8px) saturate(125%);
         }
 
         /* =====================================================================
            5. BORDERLESS ROMANTIC VIGNETTE FADE-OFF COUPLE PORTRAIT
-              (Fade-off lowered toward the bottom so upper/middle stays clear)
         ====================================================================== */
         .romantic-portrait-mask {
             -webkit-mask-image:
@@ -279,15 +266,15 @@
         }
 
         /* =====================================================================
-           6. MINIATURE LUXURY GLASSMORPHISM INVITATION CONTROLS
+           6. 3-PHASE WAX SEAL & AUDIO CONTROLS
         ====================================================================== */
         .mini-phone-scroll::-webkit-scrollbar { width: 3px; }
         .mini-phone-scroll::-webkit-scrollbar-track { background: transparent; }
-        .mini-phone-scroll::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.30); border-radius: 99px; }
+        .mini-phone-scroll::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.28); border-radius: 99px; }
 
         .mini-wax-seal {
-            background: radial-gradient(circle at 30% 26%, #F3D5A8 0%, #D2A16B 40%, #B97B68 76%, #875042 100%);
-            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.45), inset 0 1.5px 4px rgba(255, 248, 236, 0.8), inset 0 -2px 5px rgba(68, 34, 26, 0.55);
+            background: radial-gradient(circle at 30% 26%, #FCE2BE 0%, #E2A96B 40%, #C47D6A 76%, #8C4E42 100%);
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.42), inset 0 1.5px 4px rgba(255, 250, 240, 0.85), inset 0 -2px 5px rgba(68, 34, 26, 0.5);
             transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease, filter 0.5s ease;
         }
         .mini-wax-seal:hover { transform: scale(1.07); }
@@ -323,16 +310,16 @@
         }
     </style>
 </head>
-<body class="antialiased selection:bg-cyanGlow/30 selection:text-lightNeutral">
+<body class="antialiased selection:bg-warmAmber/30 selection:text-lightNeutral">
 
     <!-- =====================================================================
-         1. FIXED DEEP BLUE FUTURISTIC BACKDROP (z-0) & AMBIENT PARTICLES (z-[2])
+         1. FIXED WARM MULTI-TONE BACKDROP (z-0) & AMBIENT PARTICLES (z-[2])
     ====================================================================== -->
-    <div class="fixed inset-0 z-0 pointer-events-none jalanin-backdrop">
+    <div class="fixed inset-0 z-0 pointer-events-none jalanin-warm-backdrop">
         <div class="absolute inset-0 tech-grid-pattern opacity-70"></div>
-        <div class="absolute -top-32 -left-24 w-[130%] h-96 bg-gradient-to-r from-[#00E6FF]/16 via-[#0066FF]/14 to-transparent rotate-[-10deg] blur-3xl"></div>
-        <div class="absolute top-1/3 -right-28 w-[460px] h-[460px] bg-gradient-to-br from-[#7A3BFF]/22 to-[#0066FF]/14 rounded-full blur-[130px]"></div>
-        <div class="absolute bottom-0 left-0 w-[120%] h-80 bg-gradient-to-t from-[#0066FF]/18 via-[#0A1F7A]/25 to-transparent blur-2xl"></div>
+        <div class="absolute -top-32 -left-24 w-[130%] h-96 bg-gradient-to-r from-[#F5C482]/18 via-[#F3B4B8]/14 to-transparent rotate-[-10deg] blur-3xl"></div>
+        <div class="absolute top-1/3 -right-28 w-[460px] h-[460px] bg-gradient-to-br from-[#F3B4B8]/18 to-[#7A3BFF]/16 rounded-full blur-[130px]"></div>
+        <div class="absolute bottom-0 left-0 w-[120%] h-80 bg-gradient-to-t from-[#F5C482]/12 via-[#0A1F7A]/25 to-transparent blur-2xl"></div>
     </div>
 
     <canvas id="bg-particles-canvas" class="fixed inset-0 w-full h-full pointer-events-none touch-none z-[2]"></canvas>
@@ -373,9 +360,9 @@
                 <div>
                     <div class="flex items-center tracking-tight leading-none">
                         <span class="font-bold text-lg sm:text-xl text-lightNeutral">Jalanin</span>
-                        <span class="font-extrabold text-lg sm:text-xl text-cyanGlow">AI</span>
+                        <span class="font-extrabold text-lg sm:text-xl text-warmAmber">AI</span>
                     </div>
-                    <span class="text-[9px] sm:text-[10px] font-medium tracking-wider text-cyanGlow/85 block mt-0.5">
+                    <span class="text-[9px] sm:text-[10px] font-medium tracking-wider text-warmAmber/90 block mt-0.5">
                         Where Beautiful Moments Begin.
                     </span>
                 </div>
@@ -383,18 +370,18 @@
 
             <!-- Desktop Navigation Links -->
             <div class="hidden lg:flex items-center gap-7 text-xs font-semibold tracking-wider uppercase text-lightNeutral/85">
-                <a href="#keunggulan-ai" class="hover:text-cyanGlow transition-colors">Keunggulan</a>
-                <a href="#studio-customizer" class="hover:text-cyanGlow transition-colors">Studio Kustom</a>
-                <a href="#paket-harga" class="hover:text-cyanGlow transition-colors">Paket Harga</a>
-                <a href="#cara-pesan" class="hover:text-cyanGlow transition-colors">Cara Pesan</a>
-                <a href="#faq-section" class="hover:text-cyanGlow transition-colors">FAQ</a>
+                <a href="#keunggulan-ai" class="hover:text-warmAmber transition-colors">Keunggulan</a>
+                <a href="#studio-customizer" class="hover:text-warmAmber transition-colors">Studio Kustom</a>
+                <a href="#paket-harga" class="hover:text-warmAmber transition-colors">Paket Harga</a>
+                <a href="#cara-pesan" class="hover:text-warmAmber transition-colors">Cara Pesan</a>
+                <a href="#faq-section" class="hover:text-warmAmber transition-colors">FAQ</a>
             </div>
 
-            <!-- Direct WhatsApp CTA & Mobile Menu Toggle -->
+            <!-- Direct WhatsApp Order Button & Mobile Menu Toggle -->
             <div class="flex items-center gap-2.5">
                 <a href="https://wa.me/6285328515304?text=Halo%20JalaninAI%20Kendari%2C%20saya%20tertarik%20pesan%20undangan%20digital%20pernikahan." target="_blank" rel="noopener noreferrer" class="btn-whatsapp-ai px-4 py-2.5 rounded-full text-xs font-bold tracking-wide inline-flex items-center gap-1.5">
                     <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
-                    <span class="hidden sm:inline">Konsultasi WA</span>
+                    <span class="hidden sm:inline">Order WA</span>
                     <span class="sm:hidden">Order</span>
                 </a>
                 <button id="mobile-menu-btn" type="button" aria-label="Buka Menu" class="lg:hidden ai-glass-pill w-9 h-9 rounded-full flex items-center justify-center text-lightNeutral cursor-pointer">
@@ -405,37 +392,37 @@
 
         <!-- Mobile Navigation Drawer -->
         <div id="mobile-menu-drawer" class="hidden lg:hidden max-w-6xl mx-auto mt-2 ai-glass-card rounded-3xl p-5 space-y-2.5 text-center pointer-events-auto">
-            <a href="#keunggulan-ai" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-cyanGlow">Keunggulan Teknologi AI</a>
-            <a href="#studio-customizer" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-cyanGlow">Interactive Studio Kustom</a>
-            <a href="#paket-harga" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-cyanGlow">Paket &amp; Harga Kendari</a>
-            <a href="#cara-pesan" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-cyanGlow">Cara Pemesanan</a>
-            <a href="#faq-section" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-cyanGlow">Pertanyaan Umum (FAQ)</a>
+            <a href="#keunggulan-ai" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-warmAmber">Keunggulan Fitur</a>
+            <a href="#studio-customizer" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-warmAmber">Interactive Studio Kustom</a>
+            <a href="#paket-harga" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-warmAmber">Paket &amp; Harga Kendari</a>
+            <a href="#cara-pesan" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-warmAmber">Cara Pemesanan</a>
+            <a href="#faq-section" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-warmAmber">Pertanyaan Umum (FAQ)</a>
         </div>
     </nav>
 
     <!-- =====================================================================
-         3. HERO SECTION — SPOTLIGHT "WHERE BEAUTIFUL MOMENTS BEGIN."
+         3. HERO SECTION — ENLARGED BRANDING + SPOTLIGHT TAGLINE
     ====================================================================== -->
-    <header class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-24 pb-14 sm:pt-28 sm:pb-18">
-        <div class="ai-glass-card rounded-[2.5rem] p-6 sm:p-12 lg:p-16 text-center relative overflow-hidden">
+    <header class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-28 pb-16 sm:pt-32 sm:pb-20">
+        <div class="ai-glass-card rounded-[2.5rem] p-7 sm:p-12 lg:p-16 text-center relative overflow-hidden">
             <svg class="absolute -top-12 -right-12 w-72 h-72 opacity-20 pointer-events-none" viewBox="0 0 200 200" fill="none">
-                <path d="M20 170 C60 90, 110 45, 185 20" stroke="#00E6FF" stroke-width="2"/>
-                <path d="M40 190 C85 110, 130 65, 195 45" stroke="#7A3BFF" stroke-width="2"/>
+                <path d="M20 170 C60 90, 110 45, 185 20" stroke="#F5C482" stroke-width="2"/>
+                <path d="M40 190 C85 110, 130 65, 195 45" stroke="#F3B4B8" stroke-width="2"/>
             </svg>
             <svg class="absolute -bottom-12 -left-12 w-72 h-72 opacity-20 rotate-180 pointer-events-none" viewBox="0 0 200 200" fill="none">
-                <path d="M20 170 C60 90, 110 45, 185 20" stroke="#00E6FF" stroke-width="2"/>
-                <path d="M40 190 C85 110, 130 65, 195 45" stroke="#7A3BFF" stroke-width="2"/>
+                <path d="M20 170 C60 90, 110 45, 185 20" stroke="#F5C482" stroke-width="2"/>
+                <path d="M40 190 C85 110, 130 65, 195 45" stroke="#F3B4B8" stroke-width="2"/>
             </svg>
 
             <div class="relative z-10 max-w-3xl mx-auto">
-                <!-- Larger Centered JalaninAI 3D Ribbon Logo + Larger Wordmark -->
-                <div class="flex flex-col items-center justify-center mb-5">
-                    <div class="w-28 h-28 sm:w-36 sm:h-36 flex items-center justify-center mb-3 overflow-visible bg-transparent">
+                <!-- Noticeably Larger Centered 3D Ribbon Logo + Wordmark -->
+                <div class="flex flex-col items-center justify-center mb-6">
+                    <div class="w-32 h-32 sm:w-40 sm:h-40 flex items-center justify-center mb-3.5 overflow-visible bg-transparent">
                         <img src="https://github.com/Evanchris-design/aset-logo/blob/main/Logo%20Pita%20Neon%20Biru%20dan%20Ungu.png?raw=true"
                              alt="Logo JalaninAI"
-                             class="logo-jalaninai-blend w-24 h-24 sm:w-32 sm:h-32 object-contain"
+                             class="logo-jalaninai-blend w-28 h-28 sm:w-36 sm:h-36 object-contain"
                              onerror="this.style.display='none'; document.getElementById('hero-ribbon-fallback').classList.remove('hidden');">
-                        <svg id="hero-ribbon-fallback" class="hidden w-24 h-24 sm:w-32 sm:h-32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Pita 3D JalaninAI">
+                        <svg id="hero-ribbon-fallback" class="hidden w-28 h-28 sm:w-36 sm:h-36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Pita 3D JalaninAI">
                             <defs>
                                 <linearGradient id="heroRibbonTopGrad" x1="28" y1="8" x2="54" y2="28" gradientUnits="userSpaceOnUse">
                                     <stop offset="0%" stop-color="#00E6FF"/>
@@ -458,17 +445,17 @@
                     </div>
 
                     <div class="flex items-center tracking-tight leading-none">
-                        <span class="font-extrabold text-4xl sm:text-5xl lg:text-6xl text-lightNeutral">Jalanin</span>
-                        <span class="font-extrabold text-4xl sm:text-5xl lg:text-6xl text-cyanGlow">AI</span>
+                        <span class="font-extrabold text-4xl sm:text-6xl text-lightNeutral">Jalanin</span>
+                        <span class="font-extrabold text-4xl sm:text-6xl text-warmAmber">AI</span>
                     </div>
                 </div>
 
                 <!-- Spotlight Tagline -->
-                <h1 class="text-2xl sm:text-4xl lg:text-[2.85rem] font-extrabold text-jalanin-gradient tracking-tight leading-tight mt-2">
+                <h1 class="text-2xl sm:text-4xl lg:text-[2.9rem] font-extrabold text-jalanin-warm-gradient tracking-tight leading-tight mt-2">
                     Where Beautiful Moments Begin.
                 </h1>
 
-                <!-- Smaller Understated Descriptive Subline -->
+                <!-- Compact Descriptive Subline -->
                 <p class="mt-3.5 text-xs sm:text-sm font-normal text-lightNeutral/80 max-w-xl mx-auto leading-relaxed">
                     Undangan Pernikahan Digital Modern &amp; Mewah untuk Momen Spesial di Kota Kendari
                 </p>
@@ -477,11 +464,11 @@
                 <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
                     <a href="#studio-customizer" class="btn-jalanin-primary w-full sm:w-auto px-7 py-4 rounded-full font-bold text-xs sm:text-sm tracking-wider uppercase inline-flex items-center justify-center gap-2.5">
                         <i data-lucide="sliders" class="w-4 h-4"></i>
-                        <span>Coba Studio Desain</span>
+                        <span>Buka Studio Desain</span>
                     </a>
                     <a href="https://wa.me/6285328515304?text=Halo%20JalaninAI%20Kendari%2C%20saya%20ingin%20konsultasi%20pembuatan%20undangan%20digital%20pernikahan." target="_blank" rel="noopener noreferrer" class="btn-whatsapp-ai w-full sm:w-auto px-7 py-4 rounded-full font-bold text-xs sm:text-sm tracking-wider uppercase inline-flex items-center justify-center gap-2.5">
                         <i data-lucide="message-circle" class="w-4 h-4"></i>
-                        <span>Konsultasi via WhatsApp</span>
+                        <span>Pesan via WhatsApp</span>
                     </a>
                 </div>
             </div>
@@ -489,24 +476,24 @@
     </header>
 
     <!-- =====================================================================
-         4. KEUNGGULAN TEKNOLOGI & FITUR UNDANGAN DIGITAL JALANINAI
+         4. KEUNGGULAN & FITUR UNDANGAN DIGITAL JALANINAI
     ====================================================================== -->
-    <section id="keunggulan-ai" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
-        <div class="text-center mb-10 reveal">
-            <span class="ai-glass-pill inline-block px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest text-cyanGlow uppercase mb-2.5">
-                Fitur Unggulan JalaninAI
+    <section id="keunggulan-ai" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+        <div class="text-center mb-12 reveal">
+            <span class="ai-glass-pill inline-block px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest text-warmAmber uppercase mb-3">
+                Keunggulan Layanan
             </span>
             <h2 class="text-2xl sm:text-4xl font-extrabold text-lightNeutral">
-                Teknologi Modern untuk Undangan Berkelas
+                Dirancang Hangat &amp; Elegan untuk Kendari
             </h2>
-            <p class="mt-2.5 text-xs sm:text-sm text-lightNeutral/80 max-w-xl mx-auto leading-relaxed">
-                Dirancang khusus agar mudah dibuka di semua jenis ponsel, hemat kuota, dan memberikan pengalaman romantis yang memukau bagi setiap tamu.
+            <p class="mt-3 text-xs sm:text-sm text-lightNeutral/80 max-w-xl mx-auto leading-relaxed">
+                Setiap undangan menyesuaikan nuansa tema pilihan Anda—mulai dari Christian, Islami, Kerajaan, hingga Floral Garden—dengan tampilan ringan di semua ponsel.
             </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 reveal">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
             <div class="ai-glass-card rounded-3xl p-6">
-                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-cyanGlow/20 to-aiBlue/25 border border-cyanGlow/40 flex items-center justify-center text-cyanGlow mb-4">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-warmAmber/20 to-warmRose/25 border border-warmAmber/40 flex items-center justify-center text-warmAmber mb-4">
                     <i data-lucide="sparkles" class="w-5 h-5"></i>
                 </div>
                 <h3 class="text-lg font-bold text-lightNeutral mb-1.5">Segel Lilin Interaktif 3 Fase</h3>
@@ -516,52 +503,52 @@
             </div>
 
             <div class="ai-glass-card rounded-3xl p-6">
-                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-techPurple/25 to-aiBlue/25 border border-techPurple/50 flex items-center justify-center text-[#C4A6FF] mb-4">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-warmRose/25 to-techPurple/20 border border-warmRose/45 flex items-center justify-center text-warmRose mb-4">
                     <i data-lucide="music" class="w-5 h-5"></i>
                 </div>
-                <h3 class="text-lg font-bold text-lightNeutral mb-1.5">Musik Instrumental 90 BPM</h3>
+                <h3 class="text-lg font-bold text-lightNeutral mb-1.5">Musik Piano &amp; Gitar 90 BPM</h3>
                 <p class="text-xs sm:text-sm text-lightNeutral/80 leading-relaxed">
-                    Lantunan piano dan gitar akustik ber-tempo 90 BPM tanpa vokal yang hangat dan jernih langsung mengiringi saat undangan dibuka.
+                    Lantunan piano dan gitar akustik ber-tempo 90 BPM yang lembut dan menenangkan langsung mengiringi saat undangan dibuka.
                 </p>
             </div>
 
             <div class="ai-glass-card rounded-3xl p-6">
-                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-cyanGlow/20 to-techPurple/25 border border-cyanGlow/40 flex items-center justify-center text-cyanGlow mb-4">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-warmAmber/20 to-cyanGlow/20 border border-warmAmber/40 flex items-center justify-center text-warmAmber mb-4">
                     <i data-lucide="layers" class="w-5 h-5"></i>
                 </div>
-                <h3 class="text-lg font-bold text-lightNeutral mb-1.5">Luminous Frosted Glass</h3>
+                <h3 class="text-lg font-bold text-lightNeutral mb-1.5">Glass Card Bening &amp; Kelopak</h3>
                 <p class="text-xs sm:text-sm text-lightNeutral/80 leading-relaxed">
-                    Kartu kaca transparan bercahaya dengan kelopak bunga lembut yang melayang di lapisan belakang kartu untuk suasana romantis.
+                    Kartu kaca transparan lembut dengan kelopak bunga jatuh di lapisan belakang kartu agar gradasi warna dan foto tetap memukau.
                 </p>
             </div>
 
             <div class="ai-glass-card rounded-3xl p-6">
-                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-aiBlue/25 to-cyanGlow/20 border border-aiBlue/50 flex items-center justify-center text-cyanGlow mb-4">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-warmRose/20 to-warmAmber/20 border border-warmRose/40 flex items-center justify-center text-warmRose mb-4">
                     <i data-lucide="user-check" class="w-5 h-5"></i>
                 </div>
-                <h3 class="text-lg font-bold text-lightNeutral mb-1.5">Link Nama Tamu Otomatis</h3>
+                <h3 class="text-lg font-bold text-lightNeutral mb-1.5">Link Nama Tamu Personal</h3>
                 <p class="text-xs sm:text-sm text-lightNeutral/80 leading-relaxed">
-                    Kirim link personal untuk setiap tamu menggunakan parameter <code class="text-cyanGlow">?to=</code> atau <code class="text-cyanGlow">?u=</code> tanpa batas jumlah tamu.
+                    Bagikan undangan dengan sapaan nama tamu personal secara otomatis untuk setiap undangan tanpa batas jumlah tamu.
                 </p>
             </div>
 
             <div class="ai-glass-card rounded-3xl p-6">
-                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-techPurple/25 to-cyanGlow/20 border border-techPurple/50 flex items-center justify-center text-[#C4A6FF] mb-4">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-warmAmber/20 to-techPurple/20 border border-warmAmber/40 flex items-center justify-center text-warmAmber mb-4">
                     <i data-lucide="image" class="w-5 h-5"></i>
                 </div>
                 <h3 class="text-lg font-bold text-lightNeutral mb-1.5">Galeri Lightbox &amp; RSVP Live</h3>
                 <p class="text-xs sm:text-sm text-lightNeutral/80 leading-relaxed">
-                    Galeri foto prewedding beresolusi tinggi dengan perbesaran penuh serta buku ucapan tamu &amp; konfirmasi kehadiran <em>real-time</em>.
+                    Galeri foto prewedding dengan tampilan zoom lightbox serta konfirmasi kehadiran dan buku ucapan tamu secara langsung.
                 </p>
             </div>
 
             <div class="ai-glass-card rounded-3xl p-6">
-                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-cyanGlow/20 to-aiBlue/25 border border-cyanGlow/40 flex items-center justify-center text-cyanGlow mb-4">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-cyanGlow/20 to-warmAmber/20 border border-cyanGlow/35 flex items-center justify-center text-cyanGlow mb-4">
                     <i data-lucide="map-pin" class="w-5 h-5"></i>
                 </div>
-                <h3 class="text-lg font-bold text-lightNeutral mb-1.5">Navigasi Gedung &amp; Hotel Kendari</h3>
+                <h3 class="text-lg font-bold text-lightNeutral mb-1.5">Lokasi Acara di Kendari</h3>
                 <p class="text-xs sm:text-sm text-lightNeutral/80 leading-relaxed">
-                    Pin titik koordinat Google Maps akurat untuk Hotel Claro, Zahra Syariah, Azizah, Swiss-Belhotel, hingga kediaman pribadi di Kendari.
+                    Integrasi peta lokasi acara di sekitar Kota Kendari maupun luar kota agar tamu mudah menavigasi arah ke venue.
                 </p>
             </div>
         </div>
@@ -570,26 +557,26 @@
     <!-- =====================================================================
          5. INTERACTIVE STUDIO CUSTOMIZER (2-COLUMN SPLIT-SCREEN LAYOUT)
     ====================================================================== -->
-    <section id="studio-customizer" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
-        <div class="text-center mb-10 reveal">
-            <span class="ai-glass-pill inline-block px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest text-cyanGlow uppercase mb-2.5">
+    <section id="studio-customizer" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+        <div class="text-center mb-12 reveal">
+            <span class="ai-glass-pill inline-block px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest text-warmAmber uppercase mb-3">
                 Interactive Studio Customizer
             </span>
             <h2 class="text-2xl sm:text-4xl font-extrabold text-lightNeutral">
                 Coba &amp; Racik Desain Undangan Anda
             </h2>
-            <p class="mt-2.5 text-xs sm:text-sm text-lightNeutral/80 max-w-xl mx-auto leading-relaxed">
-                Pilih 1 dari 8 tema acara dan padukan dengan 8 palet warna favorit Anda. Ketuk segel lilin atau <strong>Buka Undangan</strong> di layar HP sebelah kanan untuk merasakan nuansa romantisnya!
+            <p class="mt-3 text-xs sm:text-sm text-lightNeutral/80 max-w-xl mx-auto leading-relaxed">
+                Pilih 1 dari 8 tema (termasuk <strong>Christian</strong> dengan ayat Alkitab &amp; Pemberkatan Nikah, serta <strong>Islami</strong> dengan QS. Ar-Rum: 21 &amp; Akad Nikah), atur warna, font, dan nama tamu langsung di layar HP.
             </p>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center reveal">
-            <!-- PANEL KIRI: 1. Pilih tema (4x2) + 2. Pilih warna (8 Swatches) + 3. Simulasi Nama -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal">
+            <!-- PANEL KIRI: 1. Pilih Tema (8 Tema) + 2. Pilih Warna (8 Swatches) + 3. Font & Simulasi Nama -->
             <div class="lg:col-span-7 ai-glass-card rounded-[2.25rem] p-5 sm:p-8 space-y-7">
                 <!-- LANGKAH 1: PILIH TEMA (GRID 4 KOLOM X 2 BARIS = 8 TEMA) -->
                 <div>
                     <div class="flex items-center gap-2.5 mb-4">
-                        <span class="w-6 h-6 rounded-full bg-gradient-to-br from-cyanGlow to-aiBlue text-midnightNavy font-extrabold text-xs flex items-center justify-center shadow">
+                        <span class="w-6 h-6 rounded-full bg-gradient-to-br from-warmAmber to-warmRose text-midnightNavy font-extrabold text-xs flex items-center justify-center shadow">
                             1
                         </span>
                         <h3 class="text-lg sm:text-xl font-bold text-lightNeutral">
@@ -598,9 +585,31 @@
                     </div>
 
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                        <button type="button" onclick="selectStudioTheme('kerajaan')" id="theme-card-kerajaan" class="theme-tile-card active-tile rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
-                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#172B6E] to-[#0B1540] border border-cyanGlow/25 flex items-center justify-center mb-2">
-                                <svg class="w-8 h-8 text-[#F4C97A]" viewBox="0 0 36 36" fill="none">
+                        <button type="button" onclick="selectStudioTheme('christian')" id="theme-card-christian" class="theme-tile-card active-tile rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
+                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#2B2452] to-[#14112B] border border-warmAmber/30 flex items-center justify-center mb-2">
+                                <svg class="w-8 h-8 text-[#F5C482]" viewBox="0 0 36 36" fill="none">
+                                    <path d="M18 7V29M11 14H25" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                                    <circle cx="18" cy="14" r="7" stroke="currentColor" stroke-width="1.3" stroke-dasharray="2 2"/>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold text-lightNeutral leading-tight">Christian</span>
+                            <span class="text-[10px] text-lightNeutral/70 mt-0.5 leading-tight">Ayat &amp; Pemberkatan</span>
+                        </button>
+
+                        <button type="button" onclick="selectStudioTheme('islami')" id="theme-card-islami" class="theme-tile-card rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
+                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#16463E] to-[#0A2420] border border-warmAmber/30 flex items-center justify-center mb-2">
+                                <svg class="w-8 h-8 text-[#8CE0B3]" viewBox="0 0 36 36" fill="none">
+                                    <path d="M21 8C15.5 8.5 11.5 13 11.5 18.5C11.5 24.3 16.2 29 22 29C24.8 29 27.3 27.9 29.2 26.1C24.2 26.8 19.5 22.9 19.5 17.8C19.5 13.7 22.2 10.2 26 9C24.4 8.3 22.7 7.9 21 8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" fill="currentColor" fill-opacity="0.2"/>
+                                    <circle cx="26.5" cy="13.5" r="1.5" fill="#F5C482"/>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold text-lightNeutral leading-tight">Islami</span>
+                            <span class="text-[10px] text-lightNeutral/70 mt-0.5 leading-tight">Ar-Rum &amp; Akad Nikah</span>
+                        </button>
+
+                        <button type="button" onclick="selectStudioTheme('kerajaan')" id="theme-card-kerajaan" class="theme-tile-card rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
+                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#4D2E3B] to-[#231424] border border-warmAmber/30 flex items-center justify-center mb-2">
+                                <svg class="w-8 h-8 text-[#F5C482]" viewBox="0 0 36 36" fill="none">
                                     <path d="M6 25L4 12L12 18L18 9L24 18L32 12L30 25H6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="currentColor" fill-opacity="0.18"/>
                                     <path d="M7 29H29" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                                 </svg>
@@ -610,21 +619,21 @@
                         </button>
 
                         <button type="button" onclick="selectStudioTheme('fantasi')" id="theme-card-fantasi" class="theme-tile-card rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
-                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#3B1E78] to-[#1D0E42] border border-cyanGlow/25 flex items-center justify-center mb-2">
-                                <svg class="w-8 h-8 text-[#00E6FF]" viewBox="0 0 36 36" fill="none">
+                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#482468] to-[#211038] border border-warmAmber/30 flex items-center justify-center mb-2">
+                                <svg class="w-8 h-8 text-[#F3B4B8]" viewBox="0 0 36 36" fill="none">
                                     <path d="M18 5L20.5 13.5L29 16L20.5 18.5L18 27L15.5 18.5L7 16L15.5 13.5L18 5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" fill="currentColor" fill-opacity="0.2"/>
-                                    <circle cx="27" cy="8" r="1.5" fill="currentColor"/>
-                                    <circle cx="9" cy="25" r="1.5" fill="currentColor"/>
+                                    <circle cx="27" cy="8" r="1.5" fill="#F5C482"/>
+                                    <circle cx="9" cy="25" r="1.5" fill="#00E6FF"/>
                                 </svg>
                             </div>
-                            <span class="text-xs font-bold text-lightNeutral leading-tight">Fantasi</span>
+                            <span class="text-xs font-bold text-lightNeutral leading-tight">Fantasy</span>
                             <span class="text-[10px] text-lightNeutral/70 mt-0.5 leading-tight">Kastil &amp; bintang</span>
                         </button>
 
                         <button type="button" onclick="selectStudioTheme('floral')" id="theme-card-floral" class="theme-tile-card rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
-                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#521D3A] to-[#290D1D] border border-cyanGlow/25 flex items-center justify-center mb-2">
-                                <svg class="w-8 h-8 text-[#F6A8B8]" viewBox="0 0 36 36" fill="none">
-                                    <circle cx="18" cy="18" r="3" fill="#F4C97A"/>
+                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#5A2438] to-[#2C101C] border border-warmAmber/30 flex items-center justify-center mb-2">
+                                <svg class="w-8 h-8 text-[#F3B4B8]" viewBox="0 0 36 36" fill="none">
+                                    <circle cx="18" cy="18" r="3" fill="#F5C482"/>
                                     <ellipse cx="18" cy="10" rx="3" ry="5" stroke="currentColor" stroke-width="1.8"/>
                                     <ellipse cx="18" cy="26" rx="3" ry="5" stroke="currentColor" stroke-width="1.8"/>
                                     <ellipse cx="10" cy="18" rx="5" ry="3" stroke="currentColor" stroke-width="1.8"/>
@@ -636,8 +645,8 @@
                         </button>
 
                         <button type="button" onclick="selectStudioTheme('rustic')" id="theme-card-rustic" class="theme-tile-card rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
-                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#1C4536] to-[#0D241C] border border-cyanGlow/25 flex items-center justify-center mb-2">
-                                <svg class="w-8 h-8 text-[#8CE0B3]" viewBox="0 0 36 36" fill="none">
+                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#473324] to-[#211710] border border-warmAmber/30 flex items-center justify-center mb-2">
+                                <svg class="w-8 h-8 text-[#F5C482]" viewBox="0 0 36 36" fill="none">
                                     <path d="M8 28C13 18 20 12 29 8C27 18 21 25 11 28H8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" fill="currentColor" fill-opacity="0.18"/>
                                     <path d="M9 27L23 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
                                 </svg>
@@ -646,32 +655,9 @@
                             <span class="text-[10px] text-lightNeutral/70 mt-0.5 leading-tight">Hangat &amp; natural</span>
                         </button>
 
-                        <button type="button" onclick="selectStudioTheme('minimalis')" id="theme-card-minimalis" class="theme-tile-card rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
-                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#23325C] to-[#111933] border border-cyanGlow/25 flex items-center justify-center mb-2">
-                                <svg class="w-8 h-8 text-[#F8FAFF]" viewBox="0 0 36 36" fill="none">
-                                    <line x1="6" y1="18" x2="14" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                                    <rect x="15.5" y="15.5" width="5" height="5" transform="rotate(45 18 18)" stroke="currentColor" stroke-width="1.8"/>
-                                    <line x1="22" y1="18" x2="30" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                                </svg>
-                            </div>
-                            <span class="text-xs font-bold text-lightNeutral leading-tight">Minimalis</span>
-                            <span class="text-[10px] text-lightNeutral/70 mt-0.5 leading-tight">Bersih &amp; modern</span>
-                        </button>
-
-                        <button type="button" onclick="selectStudioTheme('islami')" id="theme-card-islami" class="theme-tile-card rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
-                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#114D44] to-[#072622] border border-cyanGlow/25 flex items-center justify-center mb-2">
-                                <svg class="w-8 h-8 text-[#F4C97A]" viewBox="0 0 36 36" fill="none">
-                                    <path d="M21 8C15.5 8.5 11.5 13 11.5 18.5C11.5 24.3 16.2 29 22 29C24.8 29 27.3 27.9 29.2 26.1C24.2 26.8 19.5 22.9 19.5 17.8C19.5 13.7 22.2 10.2 26 9C24.4 8.3 22.7 7.9 21 8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" fill="currentColor" fill-opacity="0.2"/>
-                                    <circle cx="26" cy="14" r="1.5" fill="currentColor"/>
-                                </svg>
-                            </div>
-                            <span class="text-xs font-bold text-lightNeutral leading-tight">Islami</span>
-                            <span class="text-[10px] text-lightNeutral/70 mt-0.5 leading-tight">Kubah &amp; bintang</span>
-                        </button>
-
                         <button type="button" onclick="selectStudioTheme('nusantara')" id="theme-card-nusantara" class="theme-tile-card rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
-                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#5C2032] to-[#2E0E18] border border-cyanGlow/25 flex items-center justify-center mb-2">
-                                <svg class="w-8 h-8 text-[#F4C97A]" viewBox="0 0 36 36" fill="none">
+                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#5C252B] to-[#2B1014] border border-warmAmber/30 flex items-center justify-center mb-2">
+                                <svg class="w-8 h-8 text-[#F5C482]" viewBox="0 0 36 36" fill="none">
                                     <circle cx="18" cy="18" r="2.5" fill="currentColor"/>
                                     <ellipse cx="18" cy="11" rx="2.5" ry="4" stroke="currentColor" stroke-width="1.8"/>
                                     <ellipse cx="18" cy="25" rx="2.5" ry="4" stroke="currentColor" stroke-width="1.8"/>
@@ -683,17 +669,16 @@
                             <span class="text-[10px] text-lightNeutral/70 mt-0.5 leading-tight">Motif adat</span>
                         </button>
 
-                        <button type="button" onclick="selectStudioTheme('ceria')" id="theme-card-ceria" class="theme-tile-card rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
-                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#2B3782] to-[#151C4A] border border-cyanGlow/25 flex items-center justify-center mb-2">
-                                <svg class="w-8 h-8 text-[#00E6FF]" viewBox="0 0 36 36" fill="none">
-                                    <circle cx="11" cy="17" r="3" fill="#F6A8B8"/>
-                                    <circle cx="18" cy="15" r="3.5" fill="#F4C97A"/>
-                                    <circle cx="25" cy="17" r="3" fill="#00E6FF"/>
-                                    <path d="M11 20V27M18 18.5V27M25 20V27" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <button type="button" onclick="selectStudioTheme('minimalis')" id="theme-card-minimalis" class="theme-tile-card rounded-2xl p-2.5 text-center flex flex-col items-center cursor-pointer">
+                            <div class="w-full aspect-[4/3] rounded-xl bg-gradient-to-br from-[#342B4F] to-[#171326] border border-warmAmber/30 flex items-center justify-center mb-2">
+                                <svg class="w-8 h-8 text-[#F8FAFF]" viewBox="0 0 36 36" fill="none">
+                                    <line x1="6" y1="18" x2="14" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                                    <rect x="15.5" y="15.5" width="5" height="5" transform="rotate(45 18 18)" stroke="currentColor" stroke-width="1.8"/>
+                                    <line x1="22" y1="18" x2="30" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
                                 </svg>
                             </div>
-                            <span class="text-xs font-bold text-lightNeutral leading-tight">Ceria</span>
-                            <span class="text-[10px] text-lightNeutral/70 mt-0.5 leading-tight">Ulang tahun &amp; acara</span>
+                            <span class="text-xs font-bold text-lightNeutral leading-tight">Minimalis</span>
+                            <span class="text-[10px] text-lightNeutral/70 mt-0.5 leading-tight">Bersih &amp; modern</span>
                         </button>
                     </div>
                 </div>
@@ -701,7 +686,7 @@
                 <!-- LANGKAH 2: PILIH WARNA (8 SWATCH BULATAN DUA-WARNA) -->
                 <div>
                     <div class="flex items-center gap-2.5 mb-4">
-                        <span class="w-6 h-6 rounded-full bg-gradient-to-br from-cyanGlow to-aiBlue text-midnightNavy font-extrabold text-xs flex items-center justify-center shadow">
+                        <span class="w-6 h-6 rounded-full bg-gradient-to-br from-warmAmber to-warmRose text-midnightNavy font-extrabold text-xs flex items-center justify-center shadow">
                             2
                         </span>
                         <h3 class="text-lg sm:text-xl font-bold text-lightNeutral">
@@ -710,11 +695,11 @@
                     </div>
 
                     <div class="grid grid-cols-4 sm:grid-cols-8 gap-3 text-center">
-                        <button type="button" onclick="selectStudioColor('champagne')" id="color-swatch-champagne" class="swatch-circle-btn flex flex-col items-center gap-1.5 cursor-pointer">
+                        <button type="button" onclick="selectStudioColor('champagne')" id="color-swatch-champagne" class="swatch-circle-btn active-swatch flex flex-col items-center gap-1.5 cursor-pointer">
                             <span class="swatch-ring">
                                 <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full block border border-white/30 shadow-inner" style="background: linear-gradient(135deg, #F7E8D4 52%, #CFA16B 52%);"></span>
                             </span>
-                            <span class="text-[10px] font-semibold text-lightNeutral/85 leading-tight">Champagne</span>
+                            <span class="text-[10px] font-semibold text-warmAmber leading-tight">Champagne</span>
                         </button>
 
                         <button type="button" onclick="selectStudioColor('dustyrose')" id="color-swatch-dustyrose" class="swatch-circle-btn flex flex-col items-center gap-1.5 cursor-pointer">
@@ -722,6 +707,13 @@
                                 <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full block border border-white/30 shadow-inner" style="background: linear-gradient(135deg, #F5E6E4 52%, #C97D78 52%);"></span>
                             </span>
                             <span class="text-[10px] font-semibold text-lightNeutral/85 leading-tight">Dusty Rose</span>
+                        </button>
+
+                        <button type="button" onclick="selectStudioColor('peach')" id="color-swatch-peach" class="swatch-circle-btn flex flex-col items-center gap-1.5 cursor-pointer">
+                            <span class="swatch-ring">
+                                <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full block border border-white/30 shadow-inner" style="background: linear-gradient(135deg, #FCEAD9 52%, #DC8E68 52%);"></span>
+                            </span>
+                            <span class="text-[10px] font-semibold text-lightNeutral/85 leading-tight">Peach</span>
                         </button>
 
                         <button type="button" onclick="selectStudioColor('sage')" id="color-swatch-sage" class="swatch-circle-btn flex flex-col items-center gap-1.5 cursor-pointer">
@@ -738,45 +730,46 @@
                             <span class="text-[10px] font-semibold text-lightNeutral/85 leading-tight">Lavender</span>
                         </button>
 
-                        <button type="button" onclick="selectStudioColor('peach')" id="color-swatch-peach" class="swatch-circle-btn flex flex-col items-center gap-1.5 cursor-pointer">
+                        <button type="button" onclick="selectStudioColor('burgundy')" id="color-swatch-burgundy" class="swatch-circle-btn flex flex-col items-center gap-1.5 cursor-pointer">
                             <span class="swatch-ring">
-                                <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full block border border-white/30 shadow-inner" style="background: linear-gradient(135deg, #FCEAD9 52%, #DC8E68 52%);"></span>
+                                <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full block border border-white/30 shadow-inner" style="background: linear-gradient(135deg, #541E30 52%, #E8C086 52%);"></span>
                             </span>
-                            <span class="text-[10px] font-semibold text-lightNeutral/85 leading-tight">Peach</span>
-                        </button>
-
-                        <button type="button" onclick="selectStudioColor('navy')" id="color-swatch-navy" class="swatch-circle-btn active-swatch flex flex-col items-center gap-1.5 cursor-pointer">
-                            <span class="swatch-ring">
-                                <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full block border border-white/30 shadow-inner" style="background: linear-gradient(135deg, #0A1F7A 52%, #00E6FF 52%);"></span>
-                            </span>
-                            <span class="text-[10px] font-semibold text-cyanGlow leading-tight">Navy Royal</span>
+                            <span class="text-[10px] font-semibold text-lightNeutral/85 leading-tight">Burgundy</span>
                         </button>
 
                         <button type="button" onclick="selectStudioColor('emerald')" id="color-swatch-emerald" class="swatch-circle-btn flex flex-col items-center gap-1.5 cursor-pointer">
                             <span class="swatch-ring">
-                                <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full block border border-white/30 shadow-inner" style="background: linear-gradient(135deg, #164A3B 52%, #CFA365 52%);"></span>
+                                <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full block border border-white/30 shadow-inner" style="background: linear-gradient(135deg, #164A3B 52%, #E2B87A 52%);"></span>
                             </span>
                             <span class="text-[10px] font-semibold text-lightNeutral/85 leading-tight">Emerald</span>
                         </button>
 
-                        <button type="button" onclick="selectStudioColor('burgundy')" id="color-swatch-burgundy" class="swatch-circle-btn flex flex-col items-center gap-1.5 cursor-pointer">
+                        <button type="button" onclick="selectStudioColor('navy')" id="color-swatch-navy" class="swatch-circle-btn flex flex-col items-center gap-1.5 cursor-pointer">
                             <span class="swatch-ring">
-                                <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full block border border-white/30 shadow-inner" style="background: linear-gradient(135deg, #4E1B2D 52%, #E4C08A 52%);"></span>
+                                <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full block border border-white/30 shadow-inner" style="background: linear-gradient(135deg, #13226E 52%, #F5C482 52%);"></span>
                             </span>
-                            <span class="text-[10px] font-semibold text-lightNeutral/85 leading-tight">Burgundy</span>
+                            <span class="text-[10px] font-semibold text-lightNeutral/85 leading-tight">Twilight Gold</span>
                         </button>
                     </div>
                 </div>
 
-                <!-- LANGKAH 3: SIMULASI NAMA MEMPELAI & NAMA TAMU + ORDER WHATSAPP -->
-                <div class="pt-4 border-t border-cyanGlow/20 space-y-4">
-                    <div class="flex items-center gap-2.5">
-                        <span class="w-6 h-6 rounded-full bg-gradient-to-br from-cyanGlow to-aiBlue text-midnightNavy font-extrabold text-xs flex items-center justify-center shadow">
-                            3
-                        </span>
-                        <h3 class="text-base sm:text-lg font-bold text-lightNeutral">
-                            Simulasi Nama Mempelai &amp; Tamu Undangan
-                        </h3>
+                <!-- LANGKAH 3: GAYA FONT + SIMULASI NAMA MEMPELAI & TAMU + ORDER WHATSAPP -->
+                <div class="pt-4 border-t border-warmAmber/20 space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-6 h-6 rounded-full bg-gradient-to-br from-warmAmber to-warmRose text-midnightNavy font-extrabold text-xs flex items-center justify-center shadow">
+                                3
+                            </span>
+                            <h3 class="text-base sm:text-lg font-bold text-lightNeutral">
+                                Gaya Font &amp; Simulasi Nama
+                            </h3>
+                        </div>
+
+                        <div class="flex items-center gap-1.5">
+                            <button type="button" onclick="selectStudioFont('editorial')" id="font-btn-editorial" class="font-chip-btn active-font px-3 py-1 rounded-full text-[11px] font-serif italic cursor-pointer">Editorial Serif</button>
+                            <button type="button" onclick="selectStudioFont('calligraphy')" id="font-btn-calligraphy" class="font-chip-btn px-3 py-1 rounded-full text-[11px] font-script text-sm cursor-pointer">Script</button>
+                            <button type="button" onclick="selectStudioFont('handwritten')" id="font-btn-handwritten" class="font-chip-btn px-3 py-1 rounded-full text-[11px] font-hand text-sm cursor-pointer">Handwritten</button>
+                        </div>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -803,39 +796,39 @@
 
             <!-- PANEL KANAN: MOCKUP IPHONE INTERAKTIF PENUH + STATUS CAPTION -->
             <div class="lg:col-span-5 flex flex-col items-center">
-                <div class="w-full max-w-[344px] rounded-[3.25rem] p-3 bg-gradient-to-b from-[#1A38A8] via-[#0A1F7A] to-[#040D3A] border-2 border-cyanGlow/45 shadow-[0_30px_70px_rgba(2,6,28,0.85)]">
+                <div class="w-full max-w-[344px] rounded-[3.25rem] p-3 bg-gradient-to-b from-[#2A2660] via-[#151845] to-[#080D2B] border-2 border-warmAmber/45 shadow-[0_30px_70px_rgba(3,6,22,0.75)]">
                     <!-- Dynamic Phone Screen -->
-                    <div id="studio-phone-screen" style="background: radial-gradient(circle at 25% 20%, rgba(0, 230, 255, 0.28), transparent 60%), linear-gradient(165deg, #0A1F7A 0%, #1636B8 52%, #040D3A 100%);" class="relative rounded-[2.6rem] h-[595px] flex flex-col overflow-hidden transition-all duration-500">
+                    <div id="studio-phone-screen" style="background: radial-gradient(circle at 25% 20%, rgba(255, 245, 232, 0.58), transparent 60%), linear-gradient(165deg, #EAD6BC 0%, #CFA97E 55%, #A67E53 100%);" class="relative rounded-[2.6rem] h-[595px] flex flex-col overflow-hidden transition-all duration-500">
                         <!-- Falling Blossoms / Petals Canvas Rendered Strictly BEHIND Translucent Glass Cards (z-[1]) -->
                         <canvas id="phone-blossoms-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-[1]"></canvas>
 
                         <!-- Dynamic Island Notch -->
                         <div class="relative z-30 pt-2.5 pb-1 shrink-0 pointer-events-none">
                             <div class="w-24 h-4.5 bg-black/85 rounded-full mx-auto flex items-center justify-end px-2">
-                                <span class="w-1.5 h-1.5 rounded-full bg-cyanGlow/75"></span>
+                                <span class="w-1.5 h-1.5 rounded-full bg-amber-300/80"></span>
                             </div>
                         </div>
 
                         <!-- ===============================================================
-                             VIEW 1: INTERACTIVE COVER SCREEN (WAX SEAL + LUMINOUS TRANSLUCENT GLASS)
+                             VIEW 1: INTERACTIVE COVER SCREEN (WAX SEAL + CLEAR TRANSLUCENT GLASS)
                         ================================================================ -->
                         <div id="phone-cover-view" class="relative z-20 flex-1 flex flex-col justify-between px-4 pt-2 pb-4 text-center transition-all duration-700">
                             <div class="flex flex-col items-center">
-                                <div id="phone-theme-ornament" class="w-10 h-10 rounded-full flex items-center justify-center mb-1.5 transition-all duration-300 backdrop-blur-md" style="background: rgba(255,255,255,0.14); border: 1px solid rgba(0,230,255,0.45); color: #00E6FF;">
-                                    <i data-lucide="crown" class="w-4 h-4"></i>
+                                <div id="phone-theme-ornament" class="w-10 h-10 rounded-full flex items-center justify-center mb-1.5 transition-all duration-300 backdrop-blur-md" style="background: rgba(255,250,242,0.16); border: 1px solid rgba(122,79,34,0.35); color: #7A4F22;">
+                                    <i data-lucide="cross" class="w-4 h-4"></i>
                                 </div>
-                                <span id="phone-event-subtitle" class="font-display text-[8.5px] tracking-[0.22em] uppercase opacity-95" style="color: #00E6FF;">
-                                    Royal Wedding Invitation
+                                <span id="phone-event-subtitle" class="font-display text-[8.5px] tracking-[0.22em] uppercase opacity-95 font-semibold" style="color: #7A4F22;">
+                                    Holy Matrimony Invitation
                                 </span>
                             </div>
 
-                            <!-- Luminous Translucent Frosted Glass Cover Card (~20% opacity) + Interactive Wax Seal -->
-                            <div id="studio-preview-card" class="preview-glass-box rounded-[1.75rem] p-4 my-2.5 relative overflow-hidden" style="background: rgba(12, 24, 68, 0.20); border: 1px solid rgba(255, 255, 255, 0.28);">
-                                <p id="phone-tagline" class="font-script text-xl" style="color: #00E6FF;">Forever Begins</p>
-                                <h3 id="studio-preview-couple" class="font-serif italic text-[1.65rem] font-semibold leading-tight mt-0.5 drop-shadow-sm" style="color: #F8FAFF;">
+                            <!-- Clear Translucent Frosted Glass Cover Card (~14% opacity) + Interactive Wax Seal -->
+                            <div id="studio-preview-card" class="preview-glass-box rounded-[1.75rem] p-4 my-2.5 relative overflow-hidden" style="background: rgba(255, 250, 242, 0.14); border: 1px solid rgba(255, 248, 236, 0.34);">
+                                <p id="phone-tagline" class="font-script text-xl" style="color: #7A4F22;">Forever Begins</p>
+                                <h3 id="studio-preview-couple" class="font-serif italic text-[1.65rem] font-semibold leading-tight mt-0.5 drop-shadow-sm" style="color: #24160D;">
                                     Faza Raka &amp; Nadin
                                 </h3>
-                                <p id="phone-cover-date" class="text-[9px] tracking-[0.16em] uppercase mt-1 opacity-90" style="color: #F8FAFF;">
+                                <p id="phone-cover-date" class="text-[9px] tracking-[0.16em] uppercase mt-1 opacity-90" style="color: #24160D;">
                                     Sabtu, 19 Desember 2026 &bull; Kendari
                                 </p>
 
@@ -849,7 +842,7 @@
                                             </span>
                                         </span>
                                     </button>
-                                    <span id="mini-seal-hint" class="mt-1.5 font-serif italic text-[11px] opacity-95" style="color: #00E6FF;">
+                                    <span id="mini-seal-hint" class="mt-1.5 font-serif italic text-[11px] opacity-95" style="color: #7A4F22;">
                                         Ketuk segel lilin untuk membuka
                                     </span>
                                 </div>
@@ -857,16 +850,16 @@
 
                             <!-- Translucent Guest Nameplate & Open Button -->
                             <div class="space-y-4">
-                                <div id="studio-preview-nameplate" class="preview-glass-box rounded-2xl p-3.5" style="background: rgba(12, 24, 68, 0.20); border: 1px solid rgba(255, 255, 255, 0.28);">
-                                    <p class="text-[8px] tracking-[0.18em] uppercase font-semibold" style="color: #00E6FF;">
+                                <div id="studio-preview-nameplate" class="preview-glass-box rounded-2xl p-3.5" style="background: rgba(255, 248, 238, 0.14); border: 1px solid rgba(255, 248, 236, 0.34);">
+                                    <p class="text-[8px] tracking-[0.18em] uppercase font-semibold" style="color: #7A4F22;">
                                         Kepada Yth. Bapak/Ibu/Saudara/i
                                     </p>
-                                    <p id="studio-preview-guest" class="font-serif text-base font-bold mt-0.5 truncate" style="color: #F8FAFF;">
+                                    <p id="studio-preview-guest" class="font-serif text-base font-bold mt-0.5 truncate" style="color: #24160D;">
                                         Bapak Budi Santoso &amp; Partner
                                     </p>
                                 </div>
 
-                                <button type="button" onclick="openPhoneInvitation()" id="phone-open-btn" class="w-full py-2.5 px-4 rounded-full font-bold text-[10px] tracking-[0.18em] uppercase inline-flex items-center justify-center gap-1.5 shadow-lg cursor-pointer transition-transform active:scale-95" style="background: linear-gradient(135deg, #00E6FF, #0066FF); color: #040D3A;">
+                                <button type="button" onclick="openPhoneInvitation()" id="phone-open-btn" class="w-full py-2.5 px-4 rounded-full font-bold text-[10px] tracking-[0.18em] uppercase inline-flex items-center justify-center gap-1.5 shadow-lg cursor-pointer transition-transform active:scale-95" style="background: linear-gradient(135deg, #9E703E, #754E26); color: #FFFBF5;">
                                     <i data-lucide="mail-open" class="w-3.5 h-3.5"></i>
                                     <span id="phone-open-btn-text">Buka Undangan</span>
                                 </button>
@@ -878,17 +871,17 @@
                         ================================================================ -->
                         <div id="phone-inner-view" class="relative z-20 hidden flex-1 flex-col overflow-hidden opacity-0 transition-opacity duration-700">
                             <!-- Sticky Mini Header Bar inside Phone -->
-                            <div id="phone-sticky-bar" class="px-4 py-2.5 flex items-center justify-between border-b shrink-0 backdrop-blur-md" style="background: rgba(255, 255, 255, 0.09); border-color: rgba(255, 255, 255, 0.22);">
-                                <button type="button" onclick="closePhoneInvitation()" id="phone-back-cover-btn" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[9px] font-bold uppercase tracking-wider cursor-pointer transition-transform active:scale-95" style="background: rgba(255,255,255,0.10); color: #F8FAFF; border: 1px solid rgba(255,255,255,0.24);">
+                            <div id="phone-sticky-bar" class="px-4 py-2.5 flex items-center justify-between border-b shrink-0 backdrop-blur-md" style="background: rgba(255, 250, 242, 0.14); border-color: rgba(255, 248, 236, 0.30);">
+                                <button type="button" onclick="closePhoneInvitation()" id="phone-back-cover-btn" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[9px] font-bold uppercase tracking-wider cursor-pointer transition-transform active:scale-95" style="background: rgba(255,255,255,0.14); color: #24160D; border: 1px solid rgba(36,22,13,0.22);">
                                     <i data-lucide="arrow-left" class="w-3 h-3"></i>
                                     <span>Sampul</span>
                                 </button>
 
-                                <span id="phone-mini-header-title" class="font-serif italic text-xs font-semibold truncate max-w-[125px]" style="color: #F8FAFF;">
+                                <span id="phone-mini-header-title" class="font-serif italic text-xs font-semibold truncate max-w-[125px]" style="color: #24160D;">
                                     Faza Raka &amp; Nadin
                                 </span>
 
-                                <button type="button" onclick="toggleMiniAudio()" id="phone-mini-audio-btn" title="Musik Instrumental 90 BPM" class="w-6.5 h-6.5 p-1.5 rounded-full flex items-center justify-center cursor-pointer" style="background: rgba(255,255,255,0.10); color: #00E6FF; border: 1px solid rgba(255,255,255,0.24);">
+                                <button type="button" onclick="toggleMiniAudio()" id="phone-mini-audio-btn" title="Musik Instrumental 90 BPM" class="w-6.5 h-6.5 p-1.5 rounded-full flex items-center justify-center cursor-pointer" style="background: rgba(255,255,255,0.14); color: #7A4F22; border: 1px solid rgba(122,79,34,0.30);">
                                     <span id="mini-vinyl-icon" class="mini-vinyl-spin block">
                                         <i data-lucide="disc-3" class="w-3.5 h-3.5"></i>
                                     </span>
@@ -896,21 +889,21 @@
                             </div>
 
                             <!-- Scrollable Inner Invitation Sections with Spacious Layout -->
-                            <div id="phone-inner-scroll" class="mini-phone-scroll flex-1 overflow-y-auto px-4 py-6 space-y-8 text-center">
+                            <div id="phone-inner-scroll" class="mini-phone-scroll flex-1 overflow-y-auto px-4 py-6 space-y-8 text-center" style="color: #24160D;">
                                 <!-- 1. BORDERLESS ROMANTIC COUPLE PORTRAIT WITH LOWERED VIGNETTE FADE-OFF -->
                                 <div class="relative pt-1 pb-4">
-                                    <div id="romantic-portrait-halo" class="absolute inset-x-4 top-2 h-48 rounded-full blur-2xl opacity-50 pointer-events-none" style="background: radial-gradient(circle, rgba(0, 230, 255, 0.42) 0%, transparent 72%);"></div>
+                                    <div id="romantic-portrait-halo" class="absolute inset-x-4 top-2 h-48 rounded-full blur-2xl opacity-50 pointer-events-none" style="background: radial-gradient(circle, rgba(255, 246, 230, 0.65) 0%, transparent 72%);"></div>
 
                                     <div class="relative h-56 w-full overflow-hidden romantic-portrait-mask">
                                         <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=85"
-                                             onerror="this.src='https://placehold.co/400x520/0A1F7A/F8FAFF?text=Romantic+Couple'"
+                                             onerror="this.src='https://placehold.co/400x520/EAD6BC/24160D?text=Romantic+Couple'"
                                              alt="Potret Romantis Mempelai"
                                              class="w-full h-full object-cover object-top scale-[1.02]">
-                                        <div id="romantic-portrait-fog" class="absolute inset-x-0 bottom-0 h-24 romantic-portrait-mist pointer-events-none" style="background: linear-gradient(to top, rgba(4, 13, 58, 0.85), transparent);"></div>
+                                        <div id="romantic-portrait-fog" class="absolute inset-x-0 bottom-0 h-24 romantic-portrait-mist pointer-events-none" style="background: linear-gradient(to top, rgba(166, 126, 83, 0.85), transparent);"></div>
                                     </div>
 
                                     <div class="relative z-10 -mt-12 px-2 space-y-1.5">
-                                        <p class="mini-accent font-script text-xl leading-none drop-shadow">Two Souls, One Heart</p>
+                                        <p id="mini-portrait-script" class="mini-accent inline-block px-3 py-0.5 rounded-full font-script text-xl leading-tight" style="background: rgba(255, 252, 245, 0.24); border: 1px solid rgba(255, 255, 255, 0.42); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); text-shadow: 0 1px 2px rgba(255, 255, 255, 0.45);">Two Souls, One Heart</p>
                                         <h4 id="mini-inner-couple-hero" class="font-serif italic text-[1.45rem] font-bold leading-tight drop-shadow">
                                             Faza Raka &amp; Nadin
                                         </h4>
@@ -925,43 +918,43 @@
                                     </div>
                                 </div>
 
-                                <!-- 2. Scripture Verses Card (Matius 19:6 & Kolose 3:14) -->
-                                <div class="mini-inner-card preview-glass-box rounded-2xl p-4 space-y-4">
+                                <!-- 2. THEME-SPECIFIC SACRED / ROMANTIC VERSES CARD -->
+                                <div id="mini-verses-card" class="mini-inner-card preview-glass-box rounded-2xl p-4 space-y-4">
                                     <div class="space-y-1.5">
-                                        <p class="font-serif italic text-[11px] leading-relaxed opacity-95">
+                                        <p id="mini-verse-1-text" class="font-serif italic text-[11px] leading-relaxed opacity-95">
                                             “Demikianlah mereka bukan lagi dua, melainkan satu. Karena itu, apa yang telah dipersatukan Allah, tidak boleh diceraikan manusia.”
                                         </p>
-                                        <p class="mini-accent font-display text-[8px] tracking-[0.2em] uppercase font-semibold">
+                                        <p id="mini-verse-1-ref" class="mini-accent font-display text-[8px] tracking-[0.2em] uppercase font-semibold">
                                             Matius 19 : 6
                                         </p>
                                     </div>
-                                    <div class="h-[1px] w-12 mx-auto bg-current opacity-20"></div>
-                                    <div class="space-y-1.5">
-                                        <p class="font-serif italic text-[11px] leading-relaxed opacity-95">
+                                    <div id="mini-verse-divider" class="h-[1px] w-12 mx-auto bg-current opacity-20"></div>
+                                    <div id="mini-verse-2-wrap" class="space-y-1.5">
+                                        <p id="mini-verse-2-text" class="font-serif italic text-[11px] leading-relaxed opacity-95">
                                             “Dan di atas semuanya itu: kenakanlah kasih, sebagai pengikat yang mempersatukan dan menyempurnakan.”
                                         </p>
-                                        <p class="mini-accent font-display text-[8px] tracking-[0.2em] uppercase font-semibold">
+                                        <p id="mini-verse-2-ref" class="mini-accent font-display text-[8px] tracking-[0.2em] uppercase font-semibold">
                                             Kolose 3 : 14
                                         </p>
                                     </div>
                                 </div>
 
-                                <!-- 3. Event Schedule Card (Pemberkatan Nikah & Resepsi in Kendari) -->
+                                <!-- 3. THEME-SPECIFIC CEREMONY SCHEDULE CARD -->
                                 <div class="mini-inner-card preview-glass-box rounded-2xl p-4 space-y-4">
                                     <div class="space-y-1">
-                                        <span class="mini-accent font-display text-[8.5px] tracking-[0.18em] uppercase font-bold block">Pemberkatan Nikah</span>
+                                        <span id="mini-ceremony-1-label" class="mini-accent font-display text-[8.5px] tracking-[0.18em] uppercase font-bold block">Pemberkatan Nikah</span>
                                         <p class="font-serif text-xs font-semibold">Sabtu, 19 Desember 2026</p>
-                                        <p class="text-[9px] opacity-85 leading-relaxed">09.00 – 11.00 WITA &bull; Gereja Katedral Kendari</p>
+                                        <p id="mini-ceremony-1-loc" class="text-[9px] opacity-85 leading-relaxed">09.00 – 11.00 WITA &bull; Gereja Katedral Kendari</p>
                                     </div>
                                     <div class="h-[1px] w-14 mx-auto bg-current opacity-20"></div>
                                     <div class="space-y-1">
-                                        <span class="mini-accent font-display text-[8.5px] tracking-[0.18em] uppercase font-bold block">Resepsi Pernikahan</span>
+                                        <span id="mini-ceremony-2-label" class="mini-accent font-display text-[8.5px] tracking-[0.18em] uppercase font-bold block">Resepsi Pernikahan</span>
                                         <p class="font-serif text-xs font-semibold">Sabtu, 19 Desember 2026</p>
-                                        <p class="text-[9px] opacity-85 leading-relaxed">13.00 – 16.00 WITA &bull; Claro Hotel Ballroom Kendari</p>
+                                        <p id="mini-ceremony-2-loc" class="text-[9px] opacity-85 leading-relaxed">13.00 – 16.00 WITA &bull; Claro Hotel Ballroom Kendari</p>
                                     </div>
                                 </div>
 
-                                <!-- 4. Interactive Photo Gallery (Galeri Momen Bahagia) + Lightbox Trigger -->
+                                <!-- 4. INTERACTIVE PHOTO GALLERY (GALERI MOMEN BAHAGIA) + LIGHTBOX TRIGGER -->
                                 <div class="mini-inner-card preview-glass-box rounded-2xl p-4 space-y-3.5">
                                     <div class="space-y-1">
                                         <span class="mini-accent font-display text-[8.5px] tracking-[0.18em] uppercase font-bold block">Galeri Momen Bahagia</span>
@@ -970,40 +963,40 @@
                                     <div class="grid grid-cols-2 gap-2.5">
                                         <button type="button" onclick="openMiniLightbox(0)" class="relative aspect-[4/3] rounded-xl overflow-hidden group cursor-pointer focus:outline-none">
                                             <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=400&q=80"
-                                                 onerror="this.src='https://placehold.co/300x225/0A1F7A/F8FAFF?text=Momen+1'"
+                                                 onerror="this.src='https://placehold.co/300x225/EAD6BC/24160D?text=Momen+1'"
                                                  alt="Momen Bahagia 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                                         </button>
                                         <button type="button" onclick="openMiniLightbox(1)" class="relative aspect-[4/3] rounded-xl overflow-hidden group cursor-pointer focus:outline-none">
                                             <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=400&q=80"
-                                                 onerror="this.src='https://placehold.co/300x225/0A1F7A/F8FAFF?text=Momen+2'"
+                                                 onerror="this.src='https://placehold.co/300x225/EAD6BC/24160D?text=Momen+2'"
                                                  alt="Momen Bahagia 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                                         </button>
                                         <button type="button" onclick="openMiniLightbox(2)" class="relative aspect-[4/3] rounded-xl overflow-hidden group cursor-pointer focus:outline-none">
                                             <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=400&q=80"
-                                                 onerror="this.src='https://placehold.co/300x225/0A1F7A/F8FAFF?text=Momen+3'"
+                                                 onerror="this.src='https://placehold.co/300x225/EAD6BC/24160D?text=Momen+3'"
                                                  alt="Momen Bahagia 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                                         </button>
                                         <button type="button" onclick="openMiniLightbox(3)" class="relative aspect-[4/3] rounded-xl overflow-hidden group cursor-pointer focus:outline-none">
                                             <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=400&q=80"
-                                                 onerror="this.src='https://placehold.co/300x225/0A1F7A/F8FAFF?text=Momen+4'"
+                                                 onerror="this.src='https://placehold.co/300x225/EAD6BC/24160D?text=Momen+4'"
                                                  alt="Momen Bahagia 4" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                                         </button>
                                     </div>
                                 </div>
 
-                                <!-- 5. Digital Envelope (Amplop Digital) with One-Click Copy -->
+                                <!-- 5. DIGITAL ENVELOPE (AMPLOP DIGITAL) WITH ONE-CLICK COPY -->
                                 <div class="mini-inner-card preview-glass-box rounded-2xl p-4 space-y-3">
                                     <span class="mini-accent font-display text-[8.5px] tracking-[0.18em] uppercase font-bold block">Amplop Digital</span>
                                     <p class="font-mono text-xs font-bold tracking-wider">BCA &bull; 8830 4910 22</p>
                                     <p class="text-[8.5px] opacity-85">a.n. Faza Raka Pratama</p>
                                     <div class="pt-1">
-                                        <button type="button" onclick="copyMiniBankAccount()" id="mini-copy-bank-btn" class="px-3.5 py-1.5 rounded-full text-[8.5px] font-bold uppercase tracking-wider cursor-pointer transition-transform active:scale-95" style="background: rgba(255,255,255,0.10); border: 1px solid currentColor;">
+                                        <button type="button" onclick="copyMiniBankAccount()" id="mini-copy-bank-btn" class="px-3.5 py-1.5 rounded-full text-[8.5px] font-bold uppercase tracking-wider cursor-pointer transition-transform active:scale-95" style="background: rgba(255,255,255,0.14); border: 1px solid currentColor;">
                                             Salin Nomor Rekening
                                         </button>
                                     </div>
                                 </div>
 
-                                <!-- 6. Interactive RSVP & Live Guestbook (Konfirmasi & Ucapan) -->
+                                <!-- 6. INTERACTIVE RSVP & LIVE GUESTBOOK (KONFIRMASI & UCAPAN) -->
                                 <div class="mini-inner-card preview-glass-box rounded-2xl p-4 text-left space-y-4">
                                     <div class="text-center space-y-1">
                                         <span class="mini-accent font-display text-[8.5px] tracking-[0.18em] uppercase font-bold block">Konfirmasi &amp; Ucapan</span>
@@ -1011,43 +1004,43 @@
                                     </div>
 
                                     <form id="mini-rsvp-form" onsubmit="submitMiniWish(event)" class="space-y-2.5">
-                                        <input type="text" id="mini-rsvp-name" required placeholder="Nama Anda..." class="w-full px-3 py-2 rounded-xl text-[10px] bg-white/10 border border-white/25 text-current placeholder:opacity-65 focus:outline-none">
+                                        <input type="text" id="mini-rsvp-name" required placeholder="Nama Anda..." class="w-full px-3 py-2 rounded-xl text-[10px] bg-white/15 border border-white/30 text-current placeholder:opacity-70 focus:outline-none">
 
-                                        <select id="mini-rsvp-status" class="w-full px-3 py-2 rounded-xl text-[10px] bg-white/10 border border-white/25 text-current focus:outline-none">
-                                            <option value="Hadir" class="bg-[#0A1F7A] text-white">Hadir</option>
-                                            <option value="Berhalangan Hadir" class="bg-[#0A1F7A] text-white">Berhalangan Hadir</option>
+                                        <select id="mini-rsvp-status" class="w-full px-3 py-2 rounded-xl text-[10px] bg-white/15 border border-white/30 text-current focus:outline-none">
+                                            <option value="Hadir" class="bg-[#181A4A] text-white">Hadir</option>
+                                            <option value="Berhalangan Hadir" class="bg-[#181A4A] text-white">Berhalangan Hadir</option>
                                         </select>
 
-                                        <textarea id="mini-rsvp-message" rows="2" required placeholder="Tulis ucapan &amp; doa restu..." class="w-full px-3 py-2 rounded-xl text-[10px] bg-white/10 border border-white/25 text-current placeholder:opacity-65 focus:outline-none resize-none"></textarea>
+                                        <textarea id="mini-rsvp-message" rows="2" required placeholder="Tulis ucapan &amp; doa restu..." class="w-full px-3 py-2 rounded-xl text-[10px] bg-white/15 border border-white/30 text-current placeholder:opacity-70 focus:outline-none resize-none"></textarea>
 
-                                        <button type="submit" id="mini-rsvp-submit-btn" class="w-full py-2.5 px-3 rounded-xl font-bold text-[9.5px] tracking-wider uppercase cursor-pointer shadow transition-transform active:scale-95" style="background: linear-gradient(135deg, #00E6FF, #0066FF); color: #040D3A;">
+                                        <button type="submit" id="mini-rsvp-submit-btn" class="w-full py-2.5 px-3 rounded-xl font-bold text-[9.5px] tracking-wider uppercase cursor-pointer shadow transition-transform active:scale-95" style="background: linear-gradient(135deg, #9E703E, #754E26); color: #FFFBF5;">
                                             Kirim Ucapan
                                         </button>
                                     </form>
 
                                     <!-- Live Wishes List -->
-                                    <div id="mini-wishes-list" class="pt-3.5 border-t border-white/20 space-y-3 max-h-40 overflow-y-auto mini-phone-scroll">
+                                    <div id="mini-wishes-list" class="pt-3.5 border-t border-white/25 space-y-3 max-h-40 overflow-y-auto mini-phone-scroll">
                                         <div class="mini-wish-item p-3 rounded-xl space-y-1">
                                             <div class="flex items-center justify-between gap-1.5">
                                                 <span class="font-bold text-[9.5px] truncate">Bpk. Budi Santoso</span>
-                                                <span class="px-2 py-0.5 rounded-full text-[7.5px] font-bold bg-emerald-500/20 text-emerald-200 border border-emerald-400/35 shrink-0">Hadir</span>
+                                                <span class="px-2 py-0.5 rounded-full text-[7.5px] font-bold bg-emerald-600/30 text-current border border-emerald-500/40 shrink-0">Hadir</span>
                                             </div>
-                                            <p class="text-[9px] opacity-90 leading-relaxed">Selamat berbahagia Faza Raka &amp; Nadin! Tuhan memberkati rumah tangga kalian di Kendari.</p>
+                                            <p class="text-[9px] opacity-90 leading-relaxed">Selamat berbahagia Faza Raka &amp; Nadin! Semoga senantiasa diberkati dan penuh cinta di Kendari.</p>
                                             <span class="text-[7px] opacity-65 block pt-0.5">2 jam lalu</span>
                                         </div>
 
                                         <div class="mini-wish-item p-3 rounded-xl space-y-1">
                                             <div class="flex items-center justify-between gap-1.5">
                                                 <span class="font-bold text-[9.5px] truncate">Clarissa &amp; Keluarga</span>
-                                                <span class="px-2 py-0.5 rounded-full text-[7.5px] font-bold bg-emerald-500/20 text-emerald-200 border border-emerald-400/35 shrink-0">Hadir</span>
+                                                <span class="px-2 py-0.5 rounded-full text-[7.5px] font-bold bg-emerald-600/30 text-current border border-emerald-500/40 shrink-0">Hadir</span>
                                             </div>
-                                            <p class="text-[9px] opacity-90 leading-relaxed">Lancar sampai hari H ya Nadin sayang, sampai jumpa di ballroom!</p>
+                                            <p class="text-[9px] opacity-90 leading-relaxed">Lancar sampai hari H ya Nadin sayang, sampai jumpa di Kendari!</p>
                                             <span class="text-[7px] opacity-65 block pt-0.5">5 jam lalu</span>
                                         </div>
                                     </div>
                                 </div>
 
-                                <!-- 7. Warm Invitation of Honor & Closing Blessing Card ("Yang Berbahagia") -->
+                                <!-- 7. WARM INVITATION OF HONOR & CLOSING BLESSING CARD ("YANG BERBAHAGIA") -->
                                 <div class="mini-inner-card preview-glass-box rounded-2xl p-4 space-y-4">
                                     <span class="mini-accent font-display text-[8px] tracking-[0.2em] uppercase font-bold block">
                                         Kehormatan &amp; Doa Restu
@@ -1078,7 +1071,7 @@
 
                                 <!-- Back to Cover Button -->
                                 <div class="pt-1 pb-2">
-                                    <button type="button" onclick="closePhoneInvitation()" class="w-full py-2.5 px-3 rounded-full text-[9px] font-bold uppercase tracking-wider cursor-pointer opacity-90 hover:opacity-100" style="background: rgba(255,255,255,0.10); border: 1px solid currentColor;">
+                                    <button type="button" onclick="closePhoneInvitation()" class="w-full py-2.5 px-3 rounded-full text-[9px] font-bold uppercase tracking-wider cursor-pointer opacity-90 hover:opacity-100" style="background: rgba(255,255,255,0.14); border: 1px solid currentColor;">
                                         Kembali ke Sampul Depan
                                     </button>
                                 </div>
@@ -1100,7 +1093,7 @@
 
                 <!-- Dynamic Preview Status Caption Under Phone -->
                 <p id="studio-live-caption" class="mt-4 text-xs text-center text-lightNeutral/85 max-w-xs leading-relaxed">
-                    Pratinjau tema <strong class="text-cyanGlow">Kerajaan</strong> – warna <strong class="text-lightNeutral">Navy Royal</strong>. Ketuk segel lilin atau Buka Undangan di layar HP untuk mencoba!
+                    Pratinjau tema <strong class="text-warmAmber">Christian</strong> – warna <strong class="text-lightNeutral">Champagne</strong>. Ketuk segel lilin atau Buka Undangan di layar HP untuk mencoba!
                 </p>
             </div>
         </div>
@@ -1109,60 +1102,60 @@
     <!-- =====================================================================
          6. PAKET & HARGA KHUSUS PASAR KENDARI
     ====================================================================== -->
-    <section id="paket-harga" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
-        <div class="text-center mb-11 reveal">
-            <span class="ai-glass-pill inline-block px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest text-cyanGlow uppercase mb-2.5">
+    <section id="paket-harga" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+        <div class="text-center mb-12 reveal">
+            <span class="ai-glass-pill inline-block px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest text-warmAmber uppercase mb-3">
                 Investasi Momen Bahagia
             </span>
             <h2 class="text-2xl sm:text-4xl font-extrabold text-lightNeutral">
                 Paket &amp; Harga Khusus Kendari
             </h2>
-            <p class="mt-2.5 text-xs sm:text-sm text-lightNeutral/80 max-w-xl mx-auto leading-relaxed">
-                Harga transparan tanpa biaya tersembunyi. Pilih paket yang paling sesuai dengan skala dan konsep acara pernikahan Anda.
+            <p class="mt-3 text-xs sm:text-sm text-lightNeutral/80 max-w-xl mx-auto leading-relaxed">
+                Pilihan paket terjangkau dan transparan untuk pasangan di Kendari dan sekitarnya. Klik paket untuk langsung memesan via WhatsApp.
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch reveal">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch reveal">
             <!-- 1. ESSENTIAL (Rp 99.000) -->
             <div class="ai-glass-card rounded-[2rem] p-6 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold tracking-widest text-cyanGlow uppercase">Essential</span>
-                        <i data-lucide="feather" class="w-4 h-4 text-cyanGlow"></i>
+                        <span class="text-xs font-bold tracking-widest text-warmAmber uppercase">Essential</span>
+                        <i data-lucide="feather" class="w-4 h-4 text-warmAmber"></i>
                     </div>
                     <div class="mb-4">
                         <span class="text-xs text-lightNeutral/60 line-through block">Rp 149.000</span>
                         <span class="text-3xl font-extrabold text-lightNeutral">Rp 99.000</span>
                         <span class="text-[11px] text-lightNeutral/70 block mt-0.5">Masa aktif 6 bulan</span>
                     </div>
-                    <p class="text-xs text-lightNeutral/80 leading-relaxed pb-4 border-b border-cyanGlow/15">
-                        Desain bersih &amp; modern untuk undangan digital yang praktis dan elegan.
+                    <p class="text-xs text-lightNeutral/80 leading-relaxed pb-4 border-b border-white/15">
+                        Desain bersih &amp; hangat untuk undangan digital yang praktis dan elegan.
                     </p>
                     <ul class="mt-4 space-y-2.5 text-xs text-lightNeutral/90">
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Profil mempelai &amp; kedua orang tua</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Jadwal acara &amp; Google Maps Kendari</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Galeri hingga 6 foto prewedding</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Amplop digital (salin rekening)</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Link nama tamu personal tanpa batas</span>
                         </li>
                     </ul>
                 </div>
 
-                <button type="button" onclick="orderPackage('Essential', 'Rp 99.000')" class="mt-6 w-full py-3 px-4 rounded-xl ai-glass-pill font-bold text-xs tracking-wider uppercase text-lightNeutral hover:border-cyanGlow transition-colors cursor-pointer">
+                <button type="button" onclick="orderPackage('Essential', 'Rp 99.000')" class="mt-6 w-full py-3 px-4 rounded-xl ai-glass-pill font-bold text-xs tracking-wider uppercase text-lightNeutral hover:border-warmAmber transition-colors cursor-pointer">
                     Pilih Paket Ini
                 </button>
             </div>
@@ -1171,42 +1164,42 @@
             <div class="ai-glass-card rounded-[2rem] p-6 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold tracking-widest text-[#C4A6FF] uppercase">Glamour</span>
-                        <i data-lucide="sparkles" class="w-4 h-4 text-[#C4A6FF]"></i>
+                        <span class="text-xs font-bold tracking-widest text-warmRose uppercase">Glamour</span>
+                        <i data-lucide="sparkles" class="w-4 h-4 text-warmRose"></i>
                     </div>
                     <div class="mb-4">
                         <span class="text-xs text-lightNeutral/60 line-through block">Rp 229.000</span>
                         <span class="text-3xl font-extrabold text-lightNeutral">Rp 169.000</span>
                         <span class="text-[11px] text-lightNeutral/70 block mt-0.5">Masa aktif 1 tahun</span>
                     </div>
-                    <p class="text-xs text-lightNeutral/80 leading-relaxed pb-4 border-b border-cyanGlow/15">
-                        Sentuhan kaca transparan bercahaya dengan musik 90 BPM &amp; buku ucapan.
+                    <p class="text-xs text-lightNeutral/80 leading-relaxed pb-4 border-b border-white/15">
+                        Sentuhan kaca transparan bening dengan musik 90 BPM &amp; buku ucapan tamu.
                     </p>
                     <ul class="mt-4 space-y-2.5 text-xs text-lightNeutral/90">
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Semua fitur paket <strong>Essential</strong></span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Musik instrumental romantis 90 BPM</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
-                            <span>Galeri hingga 12 foto + Love Story timeline</span>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
+                            <span>Galeri hingga 12 foto + Love Story</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Countdown timer &amp; RSVP buku ucapan</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>2x revisi teks &amp; foto gratis</span>
                         </li>
                     </ul>
                 </div>
 
-                <button type="button" onclick="orderPackage('Glamour', 'Rp 169.000')" class="mt-6 w-full py-3 px-4 rounded-xl ai-glass-pill font-bold text-xs tracking-wider uppercase text-lightNeutral hover:border-cyanGlow transition-colors cursor-pointer">
+                <button type="button" onclick="orderPackage('Glamour', 'Rp 169.000')" class="mt-6 w-full py-3 px-4 rounded-xl ai-glass-pill font-bold text-xs tracking-wider uppercase text-lightNeutral hover:border-warmAmber transition-colors cursor-pointer">
                     Pilih Paket Ini
                 </button>
             </div>
@@ -1214,44 +1207,44 @@
             <!-- 3. LUXURY (Rp 249.000 — PALING LARIS) -->
             <div class="ai-glass-card-featured rounded-[2rem] p-6 flex flex-col justify-between relative">
                 <div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                    <span class="px-3.5 py-1 rounded-full bg-gradient-to-r from-cyanGlow to-techPurple text-midnightNavy font-extrabold text-[10px] tracking-widest uppercase shadow-lg">
+                    <span class="px-3.5 py-1 rounded-full bg-gradient-to-r from-warmAmber to-warmRose text-midnightNavy font-extrabold text-[10px] tracking-widest uppercase shadow-lg">
                         Paling Laris
                     </span>
                 </div>
 
                 <div>
                     <div class="flex items-center justify-between mb-3 pt-1">
-                        <span class="text-xs font-extrabold tracking-widest text-cyanGlow uppercase">Luxury</span>
-                        <i data-lucide="gem" class="w-4 h-4 text-cyanGlow"></i>
+                        <span class="text-xs font-extrabold tracking-widest text-warmAmber uppercase">Luxury</span>
+                        <i data-lucide="gem" class="w-4 h-4 text-warmAmber"></i>
                     </div>
                     <div class="mb-4">
                         <span class="text-xs text-lightNeutral/60 line-through block">Rp 349.000</span>
-                        <span class="text-3xl font-extrabold text-jalanin-gradient">Rp 249.000</span>
-                        <span class="text-[11px] text-cyanGlow/90 font-medium block mt-0.5">Prioritas 24 Jam &bull; Aktif Selamanya</span>
+                        <span class="text-3xl font-extrabold text-jalanin-warm-gradient">Rp 249.000</span>
+                        <span class="text-[11px] text-warmAmber font-medium block mt-0.5">Prioritas 24 Jam &bull; Aktif Selamanya</span>
                     </div>
-                    <p class="text-xs text-lightNeutral/85 leading-relaxed pb-4 border-b border-cyanGlow/25">
-                        Pengalaman Romantic Glassmorphism lengkap dengan segel lilin 3 fase &amp; potret vignette fade-off.
+                    <p class="text-xs text-lightNeutral/85 leading-relaxed pb-4 border-b border-warmAmber/25">
+                        Pengalaman glassmorphism lengkap dengan segel lilin 3 fase &amp; potret vignette fade-off.
                     </p>
                     <ul class="mt-4 space-y-2.5 text-xs text-lightNeutral">
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Semua fitur paket <strong>Glamour</strong></span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
-                            <span>Segel lilin emas interaktif 3 fase</span>
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
+                            <span>Segel lilin interaktif 3 fase</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Kelopak bunga jatuh di balik kartu kaca</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Galeri 20 foto + Video Prewedding</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
-                            <span>Ayat suci &amp; Dress Code Palette</span>
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
+                            <span>Ayat suci sesuai tema &amp; kartu penutup</span>
                         </li>
                     </ul>
                 </div>
@@ -1265,42 +1258,42 @@
             <div class="ai-glass-card rounded-[2rem] p-6 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold tracking-widest text-[#F4C97A] uppercase">Royal Custom</span>
-                        <i data-lucide="crown" class="w-4 h-4 text-[#F4C97A]"></i>
+                        <span class="text-xs font-bold tracking-widest text-warmAmber uppercase">Royal Custom</span>
+                        <i data-lucide="crown" class="w-4 h-4 text-warmAmber"></i>
                     </div>
                     <div class="mb-4">
                         <span class="text-xs text-lightNeutral/60 line-through block">Rp 549.000</span>
                         <span class="text-3xl font-extrabold text-lightNeutral">Rp 399.000</span>
                         <span class="text-[11px] text-lightNeutral/70 block mt-0.5">VIP Bespoke &bull; Aktif Selamanya</span>
                     </div>
-                    <p class="text-xs text-lightNeutral/80 leading-relaxed pb-4 border-b border-cyanGlow/15">
-                        Kustomisasi penuh warna, tipografi, motif adat Tolaki/Bugis-Makassar/Nusantara, &amp; generator WA.
+                    <p class="text-xs text-lightNeutral/80 leading-relaxed pb-4 border-b border-white/15">
+                        Kustomisasi penuh warna, tipografi, nuansa adat, &amp; generator link WhatsApp tamu.
                     </p>
                     <ul class="mt-4 space-y-2.5 text-xs text-lightNeutral/90">
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Semua fitur paket <strong>Luxury</strong></span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
-                            <span>Custom warna, font, &amp; ornamen adat</span>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
+                            <span>Custom warna, font, &amp; detail tema</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
-                            <span>Halaman Generator Link WA khusus mempelai</span>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
+                            <span>Generator link WA tamu khusus mempelai</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
-                            <span>Sub-link eksklusif &amp; database tamu</span>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
+                            <span>Sub-link eksklusif &amp; daftar tamu</span>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="check" class="w-4 h-4 text-cyanGlow shrink-0 mt-0.5"></i>
+                            <i data-lucide="check" class="w-4 h-4 text-warmAmber shrink-0 mt-0.5"></i>
                             <span>Revisi sepuasnya hingga hari-H</span>
                         </li>
                     </ul>
                 </div>
 
-                <button type="button" onclick="orderPackage('Royal Custom', 'Rp 399.000')" class="mt-6 w-full py-3 px-4 rounded-xl ai-glass-pill font-bold text-xs tracking-wider uppercase text-lightNeutral hover:border-cyanGlow transition-colors cursor-pointer">
+                <button type="button" onclick="orderPackage('Royal Custom', 'Rp 399.000')" class="mt-6 w-full py-3 px-4 rounded-xl ai-glass-pill font-bold text-xs tracking-wider uppercase text-lightNeutral hover:border-warmAmber transition-colors cursor-pointer">
                     Pilih Paket Ini
                 </button>
             </div>
@@ -1310,9 +1303,9 @@
     <!-- =====================================================================
          7. ALUR PEMESANAN MUDAH (4 LANGKAH)
     ====================================================================== -->
-    <section id="cara-pesan" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
-        <div class="text-center mb-10 reveal">
-            <span class="ai-glass-pill inline-block px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest text-cyanGlow uppercase mb-2.5">
+    <section id="cara-pesan" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+        <div class="text-center mb-12 reveal">
+            <span class="ai-glass-pill inline-block px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest text-warmAmber uppercase mb-3">
                 Alur Kerja Cepat
             </span>
             <h2 class="text-2xl sm:text-4xl font-extrabold text-lightNeutral">
@@ -1320,44 +1313,44 @@
             </h2>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
             <div class="ai-glass-card rounded-3xl p-6 text-center">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyanGlow/20 to-aiBlue/25 border border-cyanGlow/45 mx-auto mb-4 flex items-center justify-center font-extrabold text-base text-cyanGlow">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-warmAmber/20 to-warmRose/25 border border-warmAmber/45 mx-auto mb-4 flex items-center justify-center font-extrabold text-base text-warmAmber">
                     01
                 </div>
-                <h3 class="text-base font-bold text-lightNeutral mb-2">Konsultasi &amp; Pilih Desain</h3>
+                <h3 class="text-base font-bold text-lightNeutral mb-2">Konsultasi &amp; Pilih Tema</h3>
                 <p class="text-xs text-lightNeutral/80 leading-relaxed">
-                    Coba kombinasi tema di Studio Kustom dan tentukan paket yang paling sesuai untuk acara Anda.
+                    Coba kombinasi tema dan warna di Studio Kustom lalu pilih paket yang sesuai.
                 </p>
             </div>
 
             <div class="ai-glass-card rounded-3xl p-6 text-center">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-techPurple/25 to-aiBlue/25 border border-techPurple/50 mx-auto mb-4 flex items-center justify-center font-extrabold text-base text-[#C4A6FF]">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-warmRose/25 to-techPurple/20 border border-warmRose/45 mx-auto mb-4 flex items-center justify-center font-extrabold text-base text-warmRose">
                     02
                 </div>
                 <h3 class="text-base font-bold text-lightNeutral mb-2">Kirim Data &amp; Foto</h3>
                 <p class="text-xs text-lightNeutral/80 leading-relaxed">
-                    Kirim biodata mempelai, lokasi acara di Kendari, rekening amplop digital, serta foto terbaik via WhatsApp.
+                    Kirim nama mempelai, jadwal &amp; lokasi acara di Kendari, rekening, serta foto prewedding via WA.
                 </p>
             </div>
 
             <div class="ai-glass-card rounded-3xl p-6 text-center">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyanGlow/20 to-techPurple/25 border border-cyanGlow/45 mx-auto mb-4 flex items-center justify-center font-extrabold text-base text-cyanGlow">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-warmAmber/20 to-cyanGlow/20 border border-warmAmber/45 mx-auto mb-4 flex items-center justify-center font-extrabold text-base text-warmAmber">
                     03
                 </div>
-                <h3 class="text-base font-bold text-lightNeutral mb-2">Pengerjaan Cepat &amp; Preview</h3>
+                <h3 class="text-base font-bold text-lightNeutral mb-2">Proses &amp; Preview Cepat</h3>
                 <p class="text-xs text-lightNeutral/80 leading-relaxed">
-                    Dalam 24 jam tim JalaninAI Kendari mengirimkan pratinjau undangan untuk Anda cek dan revisi bila perlu.
+                    Tim JalaninAI Kendari menyiapkan pratinjau undangan untuk Anda cek dan sesuaikan.
                 </p>
             </div>
 
             <div class="ai-glass-card rounded-3xl p-6 text-center">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-aiBlue/25 to-cyanGlow/20 border border-aiBlue/50 mx-auto mb-4 flex items-center justify-center font-extrabold text-base text-lightNeutral">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyanGlow/20 to-warmAmber/20 border border-cyanGlow/40 mx-auto mb-4 flex items-center justify-center font-extrabold text-base text-cyanGlow">
                     04
                 </div>
                 <h3 class="text-base font-bold text-lightNeutral mb-2">Siap Sebar Link Tamu</h3>
                 <p class="text-xs text-lightNeutral/80 leading-relaxed">
-                    Link undangan aktif sepenuhnya dan siap dibagikan ke seluruh kerabat maupun tamu VIP lewat WhatsApp.
+                    Undangan aktif dan siap dibagikan ke keluarga serta tamu undangan lewat WhatsApp.
                 </p>
             </div>
         </div>
@@ -1366,9 +1359,9 @@
     <!-- =====================================================================
          8. FAQ INTERAKTIF (ACCORDION)
     ====================================================================== -->
-    <section id="faq-section" class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
-        <div class="text-center mb-9 reveal">
-            <span class="ai-glass-pill inline-block px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest text-cyanGlow uppercase mb-2.5">
+    <section id="faq-section" class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+        <div class="text-center mb-10 reveal">
+            <span class="ai-glass-pill inline-block px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest text-warmAmber uppercase mb-3">
                 FAQ
             </span>
             <h2 class="text-2xl sm:text-4xl font-extrabold text-lightNeutral">
@@ -1379,41 +1372,41 @@
         <div class="space-y-3.5 reveal">
             <div class="ai-glass-card rounded-2xl overflow-hidden">
                 <button type="button" onclick="toggleFaq(0)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
-                    <span class="font-bold text-sm sm:text-base text-lightNeutral">Bagaimana cara menyebar link dengan nama tamu yang berbeda-beda?</span>
-                    <i id="faq-icon-0" data-lucide="chevron-down" class="w-4 h-4 text-cyanGlow transition-transform duration-300 shrink-0"></i>
+                    <span class="font-bold text-sm sm:text-base text-lightNeutral">Apakah isi ayat dan prosesi mengikuti tema yang dipilih?</span>
+                    <i id="faq-icon-0" data-lucide="chevron-down" class="w-4 h-4 text-warmAmber transition-transform duration-300 shrink-0"></i>
                 </button>
-                <div id="faq-body-0" class="hidden px-6 pb-5 text-xs sm:text-sm text-lightNeutral/80 leading-relaxed border-t border-cyanGlow/15 pt-3">
-                    Setiap undangan memiliki 1 link utama yang mendukung parameter nama tamu dinamis (<code class="text-cyanGlow">?to=Nama+Tamu</code> atau <code class="text-cyanGlow">?u=kode-tamu</code>). Untuk paket Royal Custom, Anda juga mendapatkan halaman Generator Link otomatis sehingga tinggal menyalin pesan WhatsApp siap kirim untuk setiap tamu.
+                <div id="faq-body-0" class="hidden px-6 pb-5 text-xs sm:text-sm text-lightNeutral/80 leading-relaxed border-t border-white/15 pt-3">
+                    Ya! Pada studio interaktif maupun undangan jadi, tema <strong>Christian</strong> menampilkan kutipan Alkitab (Matius 19:6 &amp; Kolose 3:14) serta prosesi <em>Pemberkatan Nikah</em> &amp; <em>Resepsi Pernikahan</em>, tema <strong>Islami</strong> menampilkan QS. Ar-Rum: 21 serta <em>Akad Nikah</em> &amp; <em>Resepsi Pernikahan</em>, dan tema lainnya menyesuaikan kutipan serta susunan acara masing-masing.
                 </div>
             </div>
 
             <div class="ai-glass-card rounded-2xl overflow-hidden">
                 <button type="button" onclick="toggleFaq(1)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
-                    <span class="font-bold text-sm sm:text-base text-lightNeutral">Berapa lama proses pembuatan undangan di JalaninAI?</span>
-                    <i id="faq-icon-1" data-lucide="chevron-down" class="w-4 h-4 text-cyanGlow transition-transform duration-300 shrink-0"></i>
+                    <span class="font-bold text-sm sm:text-base text-lightNeutral">Bagaimana cara menyebar link dengan nama tamu yang berbeda-beda?</span>
+                    <i id="faq-icon-1" data-lucide="chevron-down" class="w-4 h-4 text-warmAmber transition-transform duration-300 shrink-0"></i>
                 </button>
-                <div id="faq-body-1" class="hidden px-6 pb-5 text-xs sm:text-sm text-lightNeutral/80 leading-relaxed border-t border-cyanGlow/15 pt-3">
-                    Dengan dukungan alur kerja berbasis AI, undangan Anda selesai dalam waktu <strong>1 x 24 jam</strong> sejak data pengantin dan foto diterima lengkap oleh tim kami.
+                <div id="faq-body-1" class="hidden px-6 pb-5 text-xs sm:text-sm text-lightNeutral/80 leading-relaxed border-t border-white/15 pt-3">
+                    Setiap undangan mendukung parameter nama tamu personal (<code class="text-warmAmber">?to=Nama+Tamu</code> atau <code class="text-warmAmber">?u=kode-tamu</code>) sehingga setiap tamu melihat sapaan namanya sendiri tanpa batas jumlah tamu.
                 </div>
             </div>
 
             <div class="ai-glass-card rounded-2xl overflow-hidden">
                 <button type="button" onclick="toggleFaq(2)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
-                    <span class="font-bold text-sm sm:text-base text-lightNeutral">Apakah melayani acara pernikahan di seluruh wilayah Kendari &amp; Sultra?</span>
-                    <i id="faq-icon-2" data-lucide="chevron-down" class="w-4 h-4 text-cyanGlow transition-transform duration-300 shrink-0"></i>
+                    <span class="font-bold text-sm sm:text-base text-lightNeutral">Apakah melayani acara di Kota Kendari dan sekitarnya?</span>
+                    <i id="faq-icon-2" data-lucide="chevron-down" class="w-4 h-4 text-warmAmber transition-transform duration-300 shrink-0"></i>
                 </button>
-                <div id="faq-body-2" class="hidden px-6 pb-5 text-xs sm:text-sm text-lightNeutral/80 leading-relaxed border-t border-cyanGlow/15 pt-3">
-                    Ya! Kami berbasis di Kendari dan melayani pemesanan untuk seluruh wilayah Kota Kendari, Konawe, Kolaka, Bau-Bau, maupun luar Sulawesi Tenggara dengan integrasi titik Google Maps yang presisi.
+                <div id="faq-body-2" class="hidden px-6 pb-5 text-xs sm:text-sm text-lightNeutral/80 leading-relaxed border-t border-white/15 pt-3">
+                    Tentu. Kami melayani pemesanan undangan digital untuk acara di seluruh Kota Kendari, Sulawesi Tenggara, maupun daerah lain di Indonesia.
                 </div>
             </div>
 
             <div class="ai-glass-card rounded-2xl overflow-hidden">
                 <button type="button" onclick="toggleFaq(3)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
-                    <span class="font-bold text-sm sm:text-base text-lightNeutral">Apakah ayat suci, lagu latar, dan motif adat bisa disesuaikan?</span>
-                    <i id="faq-icon-3" data-lucide="chevron-down" class="w-4 h-4 text-cyanGlow transition-transform duration-300 shrink-0"></i>
+                    <span class="font-bold text-sm sm:text-base text-lightNeutral">Bagaimana cara langsung berkonsultasi atau memesan?</span>
+                    <i id="faq-icon-3" data-lucide="chevron-down" class="w-4 h-4 text-warmAmber transition-transform duration-300 shrink-0"></i>
                 </button>
-                <div id="faq-body-3" class="hidden px-6 pb-5 text-xs sm:text-sm text-lightNeutral/80 leading-relaxed border-t border-cyanGlow/15 pt-3">
-                    Tentu saja. Kutipan ayat suci (Alkitab maupun Al-Qur'an), susunan acara pemberkatan/akad dan resepsi, motif adat (Tolaki, Bugis-Makassar, Nusantara, maupun Modern), hingga musik latar instrumental 90 BPM bisa disesuaikan sepenuhnya.
+                <div id="faq-body-3" class="hidden px-6 pb-5 text-xs sm:text-sm text-lightNeutral/80 leading-relaxed border-t border-white/15 pt-3">
+                    Anda dapat langsung menghubungi WhatsApp resmi JalaninAI Kendari di <strong class="text-warmAmber">+62 853-2851-5304</strong> atau menekan tombol pesan pada paket dan studio pilihan Anda.
                 </div>
             </div>
         </div>
@@ -1422,7 +1415,7 @@
     <!-- =====================================================================
          9. OFFICIAL JALANINAI FOOTER & RAISED FLOATING WHATSAPP CTA (+62 853-2851-5304)
     ====================================================================== -->
-    <footer class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-20">
+    <footer class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-24">
         <div class="ai-glass-card rounded-[2.25rem] p-8 sm:p-11 text-center">
             <div class="inline-flex items-center justify-center gap-3 mb-3">
                 <div class="w-11 h-11 flex items-center justify-center overflow-visible bg-transparent">
@@ -1452,8 +1445,8 @@
                     </svg>
                 </div>
                 <div class="text-left">
-                    <span class="font-extrabold text-2xl text-lightNeutral tracking-tight">Jalanin<span class="text-cyanGlow">AI</span></span>
-                    <span class="block text-[11px] font-semibold text-cyanGlow">Where Beautiful Moments Begin.</span>
+                    <span class="font-extrabold text-2xl text-lightNeutral tracking-tight">Jalanin<span class="text-warmAmber">AI</span></span>
+                    <span class="block text-[11px] font-semibold text-warmAmber">Where Beautiful Moments Begin.</span>
                 </div>
             </div>
 
@@ -1468,22 +1461,22 @@
                 </a>
             </div>
 
-            <div class="w-20 h-[1px] bg-gradient-to-r from-transparent via-cyanGlow/45 to-transparent mx-auto my-6"></div>
+            <div class="w-20 h-[1px] bg-gradient-to-r from-transparent via-warmAmber/45 to-transparent mx-auto my-6"></div>
             <p class="text-[11px] font-medium text-lightNeutral/65 tracking-wider uppercase">
                 &copy; 2026 JalaninAI &bull; Kendari, Sulawesi Tenggara, Indonesia
             </p>
         </div>
     </footer>
 
-    <!-- Floating WhatsApp Button Positioned Higher Above Netlify Badge -->
-    <a href="https://wa.me/6285328515304?text=Halo%20JalaninAI%20Kendari%2C%20saya%20tertarik%20dengan%20jasa%20undangan%20digital." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp JalaninAI Kendari" title="Chat WhatsApp (+62 853-2851-5304)" class="fixed bottom-20 right-5 z-40 btn-whatsapp-ai px-4 py-3.5 rounded-full flex items-center gap-2 shadow-2xl">
+    <!-- Raised Floating WhatsApp Chat Button Clear Above Bottom Netlify Badge -->
+    <a href="https://wa.me/6285328515304?text=Halo%20JalaninAI%20Kendari%2C%20saya%20tertarik%20dengan%20jasa%20undangan%20digital." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp JalaninAI Kendari" title="Chat WhatsApp (+62 853-2851-5304)" class="fixed bottom-24 right-5 z-40 btn-whatsapp-ai px-4 py-3.5 rounded-full flex items-center gap-2 shadow-2xl">
         <i data-lucide="message-circle" class="w-5 h-5"></i>
         <span class="text-xs font-bold tracking-wider uppercase hidden sm:inline">Chat WA</span>
     </a>
 
     <!-- =====================================================================
-         10. JAVASCRIPT: STUDIO CUSTOMIZER, LUMINOUS GLASS, VIGNETTE PORTRAIT,
-             GALLERY LIGHTBOX, LIVE GUESTBOOK, 90 BPM SYNTH & WHATSAPP CTA
+         10. JAVASCRIPT: THEME-SPECIFIC VERSES & CEREMONIES, WARM PALETTES,
+             FONT STYLING, GALLERY LIGHTBOX, LIVE GUESTBOOK & 90 BPM AUDIO
     ====================================================================== -->
     <script>
         lucide.createIcons();
@@ -1521,26 +1514,146 @@
         }
 
         /* -------------------------------------------------------------------
-           2. INTERACTIVE STUDIO CUSTOMIZER (8 THEMES + 8 COLORS)
+           2. THEME-SPECIFIC CONTENT + WARM COLOR PALETTES + FONT STYLES
         ------------------------------------------------------------------- */
         const studioThemes = {
-            kerajaan: { label: 'Kerajaan', icon: 'crown', subtitle: 'Royal Wedding Invitation', tagline: 'Forever Begins' },
-            fantasi: { label: 'Fantasi', icon: 'sparkles', subtitle: 'Enchanted Starlight Vow', tagline: 'Written In The Stars' },
-            floral: { label: 'Floral Garden', icon: 'flower-2', subtitle: 'Botanical Bloom Wedding', tagline: 'Love In Full Bloom' },
-            rustic: { label: 'Rustic', icon: 'leaf', subtitle: 'Warm Nature Celebration', tagline: 'Together Naturally' },
-            minimalis: { label: 'Minimalis', icon: 'minus', subtitle: 'Modern Editorial Vow', tagline: 'Pure & Timeless' },
-            islami: { label: 'Islami', icon: 'moon-star', subtitle: 'Walimatul Ursy Invitation', tagline: 'Sakinah Mawaddah Warahmah' },
-            nusantara: { label: 'Nusantara', icon: 'compass', subtitle: 'Heritage & Culture Wedding', tagline: 'Harmoni Budaya & Cinta' },
-            ceria: { label: 'Ceria', icon: 'party-popper', subtitle: 'Special Celebration Invite', tagline: 'Let’s Celebrate Together' }
+            christian: {
+                label: 'Christian',
+                icon: 'cross',
+                subtitle: 'Holy Matrimony Invitation',
+                tagline: 'Forever Begins',
+                portraitScript: 'Two Souls, One Heart',
+                showSecondVerse: true,
+                verse1Text: '“Demikianlah mereka bukan lagi dua, melainkan satu. Karena itu, apa yang telah dipersatukan Allah, tidak boleh diceraikan manusia.”',
+                verse1Ref: 'Matius 19 : 6',
+                verse2Text: '“Dan di atas semuanya itu: kenakanlah kasih, sebagai pengikat yang mempersatukan dan menyempurnakan.”',
+                verse2Ref: 'Kolose 3 : 14',
+                ceremony1Label: 'Pemberkatan Nikah',
+                ceremony1Loc: '09.00 – 11.00 WITA • Gereja Katedral Kendari',
+                ceremony2Label: 'Resepsi Pernikahan',
+                ceremony2Loc: '13.00 – 16.00 WITA • Claro Hotel Ballroom Kendari'
+            },
+            islami: {
+                label: 'Islami',
+                icon: 'moon-star',
+                subtitle: 'Walimatul Ursy Invitation',
+                tagline: 'Sakinah Mawaddah Warahmah',
+                portraitScript: 'Janji Suci Sepenuh Hati',
+                showSecondVerse: false,
+                verse1Text: '“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu istri-istri dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”',
+                verse1Ref: 'QS. Ar-Rum : 21',
+                verse2Text: '',
+                verse2Ref: '',
+                ceremony1Label: 'Akad Nikah',
+                ceremony1Loc: '08.30 – 10.30 WITA • Masjid Al-Alam Kendari',
+                ceremony2Label: 'Resepsi Pernikahan',
+                ceremony2Loc: '12.00 – 15.30 WITA • Zahra Syariah Ballroom Kendari'
+            },
+            kerajaan: {
+                label: 'Kerajaan',
+                icon: 'crown',
+                subtitle: 'Royal Wedding Invitation',
+                tagline: 'A Royal Chapter Unfolds',
+                portraitScript: 'Kisah Cinta Nan Agung',
+                showSecondVerse: false,
+                verse1Text: '“Cinta yang sejati bertumbuh dalam kesetiaan, saling menghormati, dan menuntun dua hati melangkah anggun sepanjang masa.”',
+                verse1Ref: 'Royal Vow & Blessing',
+                verse2Text: '',
+                verse2Ref: '',
+                ceremony1Label: 'Prosesi Pengukuhan',
+                ceremony1Loc: '09.00 – 11.00 WITA • Kendari, Sulawesi Tenggara',
+                ceremony2Label: 'Resepsi Royal Banquet',
+                ceremony2Loc: '13.00 – 16.00 WITA • Claro Hotel Ballroom Kendari'
+            },
+            fantasi: {
+                label: 'Fantasy',
+                icon: 'sparkles',
+                subtitle: 'Enchanted Starlight Vow',
+                tagline: 'Written In The Stars',
+                portraitScript: 'Di Bawah Langit Penuh Bintang',
+                showSecondVerse: false,
+                verse1Text: '“Di antara jutaan bintang yang bersinar, takdir mempertemukan dua jiwa untuk merajut kisah abadi penuh keajaiban.”',
+                verse1Ref: 'Starlight Promise',
+                verse2Text: '',
+                verse2Ref: '',
+                ceremony1Label: 'Prosesi Janji Suci',
+                ceremony1Loc: '09.00 – 11.00 WITA • Kendari, Sulawesi Tenggara',
+                ceremony2Label: 'Resepsi Pernikahan',
+                ceremony2Loc: '13.00 – 16.00 WITA • Swiss-Belhotel Kendari'
+            },
+            floral: {
+                label: 'Floral Garden',
+                icon: 'flower-2',
+                subtitle: 'Botanical Bloom Wedding',
+                tagline: 'Love In Full Bloom',
+                portraitScript: 'Mekar Dalam Kasih Sayang',
+                showSecondVerse: false,
+                verse1Text: '“Seperti taman bunga yang mekar di pagi hari, semoga cinta kalian tumbuh harum, lembut, dan penuh kebahagiaan setiap hari.”',
+                verse1Ref: 'Garden of Love',
+                verse2Text: '',
+                verse2Ref: '',
+                ceremony1Label: 'Prosesi Akad / Pemberkatan',
+                ceremony1Loc: '09.00 – 11.00 WITA • Kendari, Sulawesi Tenggara',
+                ceremony2Label: 'Resepsi Garden Celebration',
+                ceremony2Loc: '13.00 – 16.00 WITA • Azizah Ballroom Kendari'
+            },
+            rustic: {
+                label: 'Rustic',
+                icon: 'leaf',
+                subtitle: 'Warm Nature Celebration',
+                tagline: 'Together Naturally',
+                portraitScript: 'Hangat & Tulus Apa Adanya',
+                showSecondVerse: false,
+                verse1Text: '“Dalam kehangatan kebersamaan yang sederhana dan tulus, dua langkah disatukan untuk saling menguatkan dalam setiap musim kehidupan.”',
+                verse1Ref: 'Warmth & Harmony',
+                verse2Text: '',
+                verse2Ref: '',
+                ceremony1Label: 'Prosesi Pernikahan',
+                ceremony1Loc: '09.00 – 11.00 WITA • Kendari, Sulawesi Tenggara',
+                ceremony2Label: 'Resepsi Intimate Gathering',
+                ceremony2Loc: '13.00 – 16.00 WITA • Kendari, Sulawesi Tenggara'
+            },
+            nusantara: {
+                label: 'Nusantara',
+                icon: 'compass',
+                subtitle: 'Heritage & Culture Wedding',
+                tagline: 'Harmoni Budaya & Cinta',
+                portraitScript: 'Merajut Adat & Kebersamaan',
+                showSecondVerse: false,
+                verse1Text: '“Dengan restu keluarga dan keluhuran budi, dua hati dipersatukan dalam ikatan suci yang menjunjung tinggi kasih dan kehormatan.”',
+                verse1Ref: 'Pesan Keluarga & Adat',
+                verse2Text: '',
+                verse2Ref: '',
+                ceremony1Label: 'Prosesi Adat & Akad/Nikah',
+                ceremony1Loc: '09.00 – 11.30 WITA • Kendari, Sulawesi Tenggara',
+                ceremony2Label: 'Resepsi Pernikahan',
+                ceremony2Loc: '13.00 – 16.30 WITA • Kendari, Sulawesi Tenggara'
+            },
+            minimalis: {
+                label: 'Minimalis',
+                icon: 'minus',
+                subtitle: 'Modern Editorial Vow',
+                tagline: 'Pure & Timeless',
+                portraitScript: 'Sederhana, Jernih & Abadi',
+                showSecondVerse: false,
+                verse1Text: '“Hal-hal paling bermakna sering kali hadir dalam ketenangan—dua hati yang memilih untuk saling menjaga hari demi hari.”',
+                verse1Ref: 'Timeless Moment',
+                verse2Text: '',
+                verse2Ref: '',
+                ceremony1Label: 'Prosesi Pernikahan',
+                ceremony1Loc: '09.00 – 11.00 WITA • Kendari, Sulawesi Tenggara',
+                ceremony2Label: 'Resepsi Pernikahan',
+                ceremony2Loc: '13.00 – 16.00 WITA • Kendari, Sulawesi Tenggara'
+            }
         };
 
         const studioColors = {
             champagne: {
                 label: 'Champagne',
                 screenBg: 'radial-gradient(circle at 25% 20%, rgba(255, 245, 232, 0.58), transparent 60%), linear-gradient(165deg, #EAD6BC 0%, #CFA97E 55%, #A67E53 100%)',
-                cardBg: 'rgba(255, 250, 242, 0.20)',
+                cardBg: 'rgba(255, 250, 242, 0.14)',
                 cardBorder: 'rgba(255, 248, 236, 0.34)',
-                nameplateBg: 'rgba(255, 248, 238, 0.20)',
+                nameplateBg: 'rgba(255, 248, 238, 0.14)',
                 fogGradient: 'linear-gradient(to top, rgba(166, 126, 83, 0.85), transparent)',
                 haloGradient: 'radial-gradient(circle, rgba(255, 246, 230, 0.65) 0%, transparent 72%)',
                 textPrimary: '#24160D',
@@ -1552,9 +1665,9 @@
             dustyrose: {
                 label: 'Dusty Rose',
                 screenBg: 'radial-gradient(circle at 25% 20%, rgba(255, 240, 238, 0.55), transparent 60%), linear-gradient(165deg, #E8C7C3 0%, #C78984 55%, #945854 100%)',
-                cardBg: 'rgba(255, 247, 246, 0.20)',
+                cardBg: 'rgba(255, 247, 246, 0.14)',
                 cardBorder: 'rgba(255, 242, 240, 0.34)',
-                nameplateBg: 'rgba(255, 245, 244, 0.20)',
+                nameplateBg: 'rgba(255, 245, 244, 0.14)',
                 fogGradient: 'linear-gradient(to top, rgba(148, 88, 84, 0.85), transparent)',
                 haloGradient: 'radial-gradient(circle, rgba(255, 232, 230, 0.65) 0%, transparent 72%)',
                 textPrimary: '#2B1313',
@@ -1563,12 +1676,26 @@
                 btnText: '#FFFBF5',
                 petalColors: ['rgba(255, 244, 242, 0.85)', 'rgba(224, 152, 146, 0.80)']
             },
+            peach: {
+                label: 'Peach',
+                screenBg: 'radial-gradient(circle at 25% 20%, rgba(255, 244, 234, 0.58), transparent 60%), linear-gradient(165deg, #F6D5BE 0%, #DF9B78 55%, #B06948 100%)',
+                cardBg: 'rgba(255, 249, 244, 0.14)',
+                cardBorder: 'rgba(255, 244, 235, 0.34)',
+                nameplateBg: 'rgba(255, 247, 240, 0.14)',
+                fogGradient: 'linear-gradient(to top, rgba(176, 105, 72, 0.85), transparent)',
+                haloGradient: 'radial-gradient(circle, rgba(255, 242, 230, 0.65) 0%, transparent 72%)',
+                textPrimary: '#2B160C',
+                accent: '#874628',
+                btnBg: 'linear-gradient(135deg, #C97D59, #9E5838)',
+                btnText: '#FFFBF5',
+                petalColors: ['rgba(255, 249, 244, 0.85)', 'rgba(235, 168, 134, 0.80)']
+            },
             sage: {
                 label: 'Sage',
                 screenBg: 'radial-gradient(circle at 25% 20%, rgba(235, 248, 234, 0.55), transparent 60%), linear-gradient(165deg, #C9DEC7 0%, #86AB89 55%, #547557 100%)',
-                cardBg: 'rgba(247, 252, 246, 0.20)',
+                cardBg: 'rgba(247, 252, 246, 0.14)',
                 cardBorder: 'rgba(242, 252, 241, 0.34)',
-                nameplateBg: 'rgba(245, 252, 244, 0.20)',
+                nameplateBg: 'rgba(245, 252, 244, 0.14)',
                 fogGradient: 'linear-gradient(to top, rgba(84, 117, 87, 0.85), transparent)',
                 haloGradient: 'radial-gradient(circle, rgba(236, 250, 235, 0.65) 0%, transparent 72%)',
                 textPrimary: '#132415',
@@ -1580,9 +1707,9 @@
             lavender: {
                 label: 'Lavender',
                 screenBg: 'radial-gradient(circle at 25% 20%, rgba(242, 236, 255, 0.55), transparent 60%), linear-gradient(165deg, #D8CEF0 0%, #9987C4 55%, #61508A 100%)',
-                cardBg: 'rgba(250, 248, 255, 0.20)',
+                cardBg: 'rgba(250, 248, 255, 0.14)',
                 cardBorder: 'rgba(246, 242, 255, 0.34)',
-                nameplateBg: 'rgba(248, 245, 255, 0.20)',
+                nameplateBg: 'rgba(248, 245, 255, 0.14)',
                 fogGradient: 'linear-gradient(to top, rgba(97, 80, 138, 0.85), transparent)',
                 haloGradient: 'radial-gradient(circle, rgba(242, 236, 255, 0.65) 0%, transparent 72%)',
                 textPrimary: '#1A122B',
@@ -1591,67 +1718,135 @@
                 btnText: '#FFFBF5',
                 petalColors: ['rgba(250, 248, 255, 0.85)', 'rgba(184, 166, 224, 0.80)']
             },
-            peach: {
-                label: 'Peach',
-                screenBg: 'radial-gradient(circle at 25% 20%, rgba(255, 244, 234, 0.58), transparent 60%), linear-gradient(165deg, #F6D5BE 0%, #DF9B78 55%, #B06948 100%)',
-                cardBg: 'rgba(255, 249, 244, 0.20)',
-                cardBorder: 'rgba(255, 244, 235, 0.34)',
-                nameplateBg: 'rgba(255, 247, 240, 0.20)',
-                fogGradient: 'linear-gradient(to top, rgba(176, 105, 72, 0.85), transparent)',
-                haloGradient: 'radial-gradient(circle, rgba(255, 242, 230, 0.65) 0%, transparent 72%)',
-                textPrimary: '#2B160C',
-                accent: '#874628',
-                btnBg: 'linear-gradient(135deg, #C97D59, #9E5838)',
-                btnText: '#FFFBF5',
-                petalColors: ['rgba(255, 249, 244, 0.85)', 'rgba(235, 168, 134, 0.80)']
-            },
-            navy: {
-                label: 'Navy Royal',
-                screenBg: 'radial-gradient(circle at 25% 20%, rgba(0, 230, 255, 0.28), transparent 60%), linear-gradient(165deg, #0A1F7A 0%, #1636B8 52%, #040D3A 100%)',
-                cardBg: 'rgba(12, 24, 68, 0.20)',
-                cardBorder: 'rgba(255, 255, 255, 0.26)',
-                nameplateBg: 'rgba(12, 24, 68, 0.22)',
-                fogGradient: 'linear-gradient(to top, rgba(4, 13, 58, 0.85), transparent)',
-                haloGradient: 'radial-gradient(circle, rgba(0, 230, 255, 0.42) 0%, transparent 72%)',
-                textPrimary: '#F8FAFF',
-                accent: '#00E6FF',
-                btnBg: 'linear-gradient(135deg, #00E6FF, #0066FF)',
-                btnText: '#040D3A',
-                petalColors: ['rgba(0, 230, 255, 0.72)', 'rgba(248, 250, 255, 0.75)']
+            burgundy: {
+                label: 'Burgundy',
+                screenBg: 'radial-gradient(circle at 25% 20%, rgba(245, 196, 130, 0.28), transparent 60%), linear-gradient(165deg, #3A1524 0%, #5B2238 55%, #230C16 100%)',
+                cardBg: 'rgba(255, 248, 240, 0.14)',
+                cardBorder: 'rgba(245, 196, 130, 0.30)',
+                nameplateBg: 'rgba(255, 248, 240, 0.14)',
+                fogGradient: 'linear-gradient(to top, rgba(35, 12, 22, 0.85), transparent)',
+                haloGradient: 'radial-gradient(circle, rgba(245, 196, 130, 0.45) 0%, transparent 72%)',
+                textPrimary: '#FBF4EC',
+                accent: '#F5C482',
+                btnBg: 'linear-gradient(135deg, #F5C482, #C98A5B)',
+                btnText: '#230C16',
+                petalColors: ['rgba(248, 206, 196, 0.78)', 'rgba(245, 196, 130, 0.78)']
             },
             emerald: {
                 label: 'Emerald',
-                screenBg: 'radial-gradient(circle at 25% 20%, rgba(134, 212, 174, 0.32), transparent 60%), linear-gradient(165deg, #0E2B22 0%, #184738 52%, #091C16 100%)',
-                cardBg: 'rgba(255, 255, 255, 0.20)',
-                cardBorder: 'rgba(228, 192, 138, 0.28)',
-                nameplateBg: 'rgba(255, 255, 255, 0.20)',
-                fogGradient: 'linear-gradient(to top, rgba(9, 28, 22, 0.85), transparent)',
-                haloGradient: 'radial-gradient(circle, rgba(228, 192, 138, 0.42) 0%, transparent 72%)',
+                screenBg: 'radial-gradient(circle at 25% 20%, rgba(245, 196, 130, 0.24), transparent 60%), linear-gradient(165deg, #103329 0%, #1C5242 55%, #0A211A 100%)',
+                cardBg: 'rgba(255, 252, 245, 0.14)',
+                cardBorder: 'rgba(245, 196, 130, 0.30)',
+                nameplateBg: 'rgba(255, 252, 245, 0.14)',
+                fogGradient: 'linear-gradient(to top, rgba(10, 33, 26, 0.85), transparent)',
+                haloGradient: 'radial-gradient(circle, rgba(245, 196, 130, 0.45) 0%, transparent 72%)',
                 textPrimary: '#F8FAFF',
-                accent: '#E4C08A',
-                btnBg: 'linear-gradient(135deg, #E4C08A, #C8965A)',
+                accent: '#F5C482',
+                btnBg: 'linear-gradient(135deg, #F5C482, #C4975A)',
                 btnText: '#0E2B22',
-                petalColors: ['rgba(228, 192, 138, 0.75)', 'rgba(184, 230, 206, 0.72)']
+                petalColors: ['rgba(245, 196, 130, 0.78)', 'rgba(184, 230, 206, 0.72)']
             },
-            burgundy: {
-                label: 'Burgundy',
-                screenBg: 'radial-gradient(circle at 25% 20%, rgba(217, 155, 145, 0.36), transparent 60%), linear-gradient(165deg, #2A121B 0%, #481A2B 52%, #1C0B12 100%)',
-                cardBg: 'rgba(255, 255, 255, 0.20)',
-                cardBorder: 'rgba(228, 192, 138, 0.28)',
-                nameplateBg: 'rgba(255, 255, 255, 0.20)',
-                fogGradient: 'linear-gradient(to top, rgba(28, 11, 18, 0.85), transparent)',
-                haloGradient: 'radial-gradient(circle, rgba(228, 192, 138, 0.42) 0%, transparent 72%)',
-                textPrimary: '#FBF4EC',
-                accent: '#E4C08A',
-                btnBg: 'linear-gradient(135deg, #E4C08A, #C8965A)',
-                btnText: '#220F15',
-                petalColors: ['rgba(248, 206, 196, 0.75)', 'rgba(228, 192, 138, 0.75)']
+            navy: {
+                label: 'Twilight Gold',
+                screenBg: 'radial-gradient(circle at 25% 20%, rgba(245, 196, 130, 0.26), transparent 60%), linear-gradient(165deg, #171D5C 0%, #2B2469 52%, #0B1033 100%)',
+                cardBg: 'rgba(255, 250, 242, 0.14)',
+                cardBorder: 'rgba(245, 196, 130, 0.28)',
+                nameplateBg: 'rgba(255, 250, 242, 0.14)',
+                fogGradient: 'linear-gradient(to top, rgba(11, 16, 51, 0.85), transparent)',
+                haloGradient: 'radial-gradient(circle, rgba(245, 196, 130, 0.45) 0%, transparent 72%)',
+                textPrimary: '#F8FAFF',
+                accent: '#F5C482',
+                btnBg: 'linear-gradient(135deg, #F5C482, #E08E79)',
+                btnText: '#0B1033',
+                petalColors: ['rgba(245, 196, 130, 0.78)', 'rgba(243, 180, 184, 0.75)']
             }
         };
 
-        let activeStudioThemeKey = 'kerajaan';
-        let activeStudioColorKey = 'navy';
+        const studioFonts = {
+            editorial: { label: 'Editorial Serif', className: 'font-serif italic' },
+            calligraphy: { label: 'Script', className: 'font-script' },
+            handwritten: { label: 'Handwritten', className: 'font-hand' }
+        };
+
+        let activeStudioThemeKey = 'christian';
+        let activeStudioColorKey = 'champagne';
+        let activeStudioFontKey = 'editorial';
         let isPhoneOpened = false;
+
+        function selectStudioTheme(themeKey) {
+            if (!studioThemes[themeKey]) return;
+            activeStudioThemeKey = themeKey;
+
+            document.querySelectorAll('.theme-tile-card').forEach(card => {
+                card.classList.remove('active-tile');
+            });
+            const activeCard = document.getElementById(`theme-card-${themeKey}`);
+            if (activeCard) activeCard.classList.add('active-tile');
+
+            renderStudioPhonePreview();
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+        }
+
+        function selectStudioColor(colorKey) {
+            if (!studioColors[colorKey]) return;
+            activeStudioColorKey = colorKey;
+
+            document.querySelectorAll('.swatch-circle-btn').forEach(btn => {
+                btn.classList.remove('active-swatch');
+                const label = btn.querySelector('span:last-child');
+                if (label) {
+                    label.classList.remove('text-warmAmber');
+                    label.classList.add('text-lightNeutral/85');
+                }
+            });
+            const activeBtn = document.getElementById(`color-swatch-${colorKey}`);
+            if (activeBtn) {
+                activeBtn.classList.add('active-swatch');
+                const activeLabel = activeBtn.querySelector('span:last-child');
+                if (activeLabel) {
+                    activeLabel.classList.remove('text-lightNeutral/85');
+                    activeLabel.classList.add('text-warmAmber');
+                }
+            }
+
+            renderStudioPhonePreview();
+        }
+
+        function selectStudioFont(fontKey) {
+            if (!studioFonts[fontKey]) return;
+            activeStudioFontKey = fontKey;
+
+            document.querySelectorAll('.font-chip-btn').forEach(btn => {
+                btn.classList.remove('active-font');
+            });
+            const activeBtn = document.getElementById(`font-btn-${fontKey}`);
+            if (activeBtn) activeBtn.classList.add('active-font');
+
+            applyCoupleFontStyle();
+            const captionEl = document.getElementById('studio-live-caption');
+            const themeObj = studioThemes[activeStudioThemeKey];
+            const colorObj = studioColors[activeStudioColorKey];
+            const fontObj = studioFonts[activeStudioFontKey];
+            if (captionEl && themeObj && colorObj && fontObj) {
+                captionEl.innerHTML = `Pratinjau tema <strong class="text-warmAmber">${escapeMiniHTML(themeObj.label)}</strong> – warna <strong class="text-lightNeutral">${escapeMiniHTML(colorObj.label)}</strong> (${escapeMiniHTML(fontObj.label)}).`;
+            }
+        }
+
+        function applyCoupleFontStyle() {
+            const fontObj = studioFonts[activeStudioFontKey] || studioFonts.editorial;
+            const targets = [
+                document.getElementById('studio-preview-couple'),
+                document.getElementById('mini-inner-couple-hero')
+            ];
+
+            targets.forEach(el => {
+                if (!el) return;
+                el.classList.remove('font-serif', 'italic', 'font-script', 'font-hand');
+                fontObj.className.split(' ').forEach(cls => {
+                    if (cls) el.classList.add(cls);
+                });
+            });
+        }
 
         function renderStudioPhonePreview() {
             const theme = studioThemes[activeStudioThemeKey];
@@ -1670,51 +1865,60 @@
             const guestEl = document.getElementById('studio-preview-guest');
             const openBtn = document.getElementById('phone-open-btn');
             const captionEl = document.getElementById('studio-live-caption');
-
-            screen.style.background = color.screenBg;
-
-            ornamentBox.style.borderColor = color.cardBorder;
-            ornamentBox.style.color = color.accent;
-            ornamentBox.innerHTML = `<i data-lucide="${theme.icon}" class="w-4 h-4"></i>`;
-
-            subtitleEl.textContent = theme.subtitle;
-            subtitleEl.style.color = color.accent;
-
-            card.style.background = color.cardBg;
-            card.style.borderColor = color.cardBorder;
-            card.style.color = color.textPrimary;
-
-            taglineEl.textContent = theme.tagline;
-            taglineEl.style.color = color.accent;
-
-            coupleEl.style.color = color.textPrimary;
-            if (coverDateEl) coverDateEl.style.color = color.textPrimary;
-            if (sealHintEl) sealHintEl.style.color = color.accent;
-
-            nameplate.style.background = color.nameplateBg;
-            nameplate.style.borderColor = color.cardBorder;
-            nameplate.querySelector('p').style.color = color.accent;
-            guestEl.style.color = color.textPrimary;
-
-            openBtn.style.background = color.btnBg;
-            openBtn.style.color = color.btnText;
-
-            const stickyBar = document.getElementById('phone-sticky-bar');
             const backBtn = document.getElementById('phone-back-cover-btn');
             const miniHeaderTitle = document.getElementById('phone-mini-header-title');
             const miniAudioBtn = document.getElementById('phone-mini-audio-btn');
             const miniRsvpSubmit = document.getElementById('mini-rsvp-submit-btn');
-            const innerScroll = document.getElementById('phone-inner-scroll');
-            const portraitFog = document.getElementById('romantic-portrait-fog');
+
+            if (screen) screen.style.background = color.screenBg;
+            if (ornamentBox) {
+                ornamentBox.innerHTML = `<i data-lucide="${theme.icon}" class="w-4 h-4"></i>`;
+                ornamentBox.style.color = color.accent;
+                ornamentBox.style.borderColor = color.cardBorder;
+            }
+            if (subtitleEl) {
+                subtitleEl.textContent = theme.subtitle;
+                subtitleEl.style.color = color.accent;
+            }
+            if (card) {
+                card.style.background = color.cardBg;
+                card.style.borderColor = color.cardBorder;
+            }
+            if (taglineEl) {
+                taglineEl.textContent = theme.tagline;
+                taglineEl.style.color = color.accent;
+            }
+            if (coupleEl) coupleEl.style.color = color.textPrimary;
+            if (coverDateEl) coverDateEl.style.color = color.textPrimary;
+            if (sealHintEl) sealHintEl.style.color = color.accent;
+            if (nameplate) {
+                nameplate.style.background = color.nameplateBg;
+                nameplate.style.borderColor = color.cardBorder;
+            }
+            if (guestEl) guestEl.style.color = color.textPrimary;
+            if (openBtn) {
+                openBtn.style.background = color.btnBg;
+                openBtn.style.color = color.btnText;
+            }
+
             const portraitHalo = document.getElementById('romantic-portrait-halo');
+            const portraitFog = document.getElementById('romantic-portrait-fog');
+            const innerScroll = document.getElementById('phone-inner-scroll');
+            const stickyBar = document.getElementById('phone-sticky-bar');
+            const innerHero = document.getElementById('mini-inner-couple-hero');
 
-            if (innerScroll) innerScroll.style.color = color.textPrimary;
-            if (portraitFog) portraitFog.style.background = color.fogGradient;
             if (portraitHalo) portraitHalo.style.background = color.haloGradient;
-
+            if (portraitFog) portraitFog.style.background = color.fogGradient;
+            if (innerScroll) innerScroll.style.color = color.textPrimary;
             if (stickyBar) {
                 stickyBar.style.background = color.cardBg;
                 stickyBar.style.borderColor = color.cardBorder;
+            }
+            if (innerHero) innerHero.style.color = color.textPrimary;
+
+            if (captionEl) {
+                const fontObj = studioFonts[activeStudioFontKey] || studioFonts.editorial;
+                captionEl.innerHTML = `Pratinjau tema <strong class="text-warmAmber">${escapeMiniHTML(theme.label)}</strong> – warna <strong class="text-lightNeutral">${escapeMiniHTML(color.label)}</strong> (${escapeMiniHTML(fontObj.label)}). Ketuk segel lilin atau Buka Undangan di layar HP untuk mencoba!`;
             }
             if (backBtn) {
                 backBtn.style.color = color.textPrimary;
@@ -1730,6 +1934,40 @@
                 miniRsvpSubmit.style.color = color.btnText;
             }
 
+            /* Update Theme-Specific Sacred/Romantic Verses & Ceremony Labels */
+            const portraitScriptEl = document.getElementById('mini-portrait-script');
+            const verse1TextEl = document.getElementById('mini-verse-1-text');
+            const verse1RefEl = document.getElementById('mini-verse-1-ref');
+            const verse2WrapEl = document.getElementById('mini-verse-2-wrap');
+            const verse2TextEl = document.getElementById('mini-verse-2-text');
+            const verse2RefEl = document.getElementById('mini-verse-2-ref');
+            const verseDividerEl = document.getElementById('mini-verse-divider');
+            const cer1LabelEl = document.getElementById('mini-ceremony-1-label');
+            const cer1LocEl = document.getElementById('mini-ceremony-1-loc');
+            const cer2LabelEl = document.getElementById('mini-ceremony-2-label');
+            const cer2LocEl = document.getElementById('mini-ceremony-2-loc');
+
+            if (portraitScriptEl) portraitScriptEl.textContent = theme.portraitScript;
+            if (verse1TextEl) verse1TextEl.textContent = theme.verse1Text;
+            if (verse1RefEl) verse1RefEl.textContent = theme.verse1Ref;
+
+            if (verse2WrapEl && verseDividerEl) {
+                if (theme.showSecondVerse && theme.verse2Text) {
+                    verse2WrapEl.classList.remove('hidden');
+                    verseDividerEl.classList.remove('hidden');
+                    if (verse2TextEl) verse2TextEl.textContent = theme.verse2Text;
+                    if (verse2RefEl) verse2RefEl.textContent = theme.verse2Ref;
+                } else {
+                    verse2WrapEl.classList.add('hidden');
+                    verseDividerEl.classList.add('hidden');
+                }
+            }
+
+            if (cer1LabelEl) cer1LabelEl.textContent = theme.ceremony1Label;
+            if (cer1LocEl) cer1LocEl.textContent = theme.ceremony1Loc;
+            if (cer2LabelEl) cer2LabelEl.textContent = theme.ceremony2Label;
+            if (cer2LocEl) cer2LocEl.textContent = theme.ceremony2Loc;
+
             document.querySelectorAll('.mini-inner-card').forEach(innerCard => {
                 innerCard.style.background = color.cardBg;
                 innerCard.style.border = `1px solid ${color.cardBorder}`;
@@ -1740,48 +1978,20 @@
                 acc.style.color = color.accent;
             });
 
-            captionEl.innerHTML = `Pratinjau tema <strong class="text-cyanGlow">${theme.label}</strong> – warna <strong class="text-lightNeutral">${color.label}</strong>. Ketuk segel lilin atau Buka Undangan di layar HP untuk mencoba!`;
-
-            lucide.createIcons();
-        }
-
-        function selectStudioTheme(themeKey) {
-            if (!studioThemes[themeKey]) return;
-            activeStudioThemeKey = themeKey;
-
-            document.querySelectorAll('.theme-tile-card').forEach(card => {
-                card.classList.remove('active-tile');
-            });
-            const activeCard = document.getElementById(`theme-card-${themeKey}`);
-            if (activeCard) activeCard.classList.add('active-tile');
-
-            renderStudioPhonePreview();
-        }
-
-        function selectStudioColor(colorKey) {
-            if (!studioColors[colorKey]) return;
-            activeStudioColorKey = colorKey;
-
-            document.querySelectorAll('.swatch-circle-btn').forEach(btn => {
-                btn.classList.remove('active-swatch');
-                const label = btn.querySelectorAll('span')[2];
-                if (label) {
-                    label.classList.remove('text-cyanGlow');
-                    label.classList.add('text-lightNeutral/85');
-                }
-            });
-
-            const activeBtn = document.getElementById(`color-swatch-${colorKey}`);
-            if (activeBtn) {
-                activeBtn.classList.add('active-swatch');
-                const activeLabel = activeBtn.querySelectorAll('span')[2];
-                if (activeLabel) {
-                    activeLabel.classList.remove('text-lightNeutral/85');
-                    activeLabel.classList.add('text-cyanGlow');
-                }
+            if (portraitScriptEl) {
+                const isDarkBg = ['burgundy', 'emerald', 'navy'].includes(activeStudioColorKey);
+                portraitScriptEl.style.background = isDarkBg
+                    ? 'rgba(10, 16, 44, 0.56)'
+                    : 'rgba(255, 252, 245, 0.34)';
+                portraitScriptEl.style.borderColor = isDarkBg
+                    ? 'rgba(245, 196, 130, 0.45)'
+                    : 'rgba(255, 255, 255, 0.52)';
+                portraitScriptEl.style.textShadow = isDarkBg
+                    ? '0 1px 6px rgba(0, 0, 0, 0.65)'
+                    : '0 1px 2px rgba(255, 255, 255, 0.55)';
             }
 
-            renderStudioPhonePreview();
+            applyCoupleFontStyle();
         }
 
         const coupleInput = document.getElementById('studio-couple-input');
@@ -2084,8 +2294,8 @@
 
             const isAttending = status === 'Hadir';
             const badgeClass = isAttending
-                ? 'bg-emerald-500/20 text-emerald-200 border border-emerald-400/35'
-                : 'bg-white/10 text-current opacity-85 border border-white/22';
+                ? 'bg-emerald-600/30 text-current border border-emerald-500/40'
+                : 'bg-white/15 text-current opacity-85 border border-white/25';
 
             const wishCard = document.createElement('div');
             wishCard.className = 'mini-wish-item p-3 rounded-xl space-y-1 transition-all duration-300';
@@ -2148,7 +2358,7 @@
             }
             draw() {
                 if (!phoneCtx) return;
-                const activeColor = studioColors[activeStudioColorKey] || studioColors.navy;
+                const activeColor = studioColors[activeStudioColorKey] || studioColors.champagne;
                 const fillClr = activeColor.petalColors[this.colorIdx] || 'rgba(255,255,255,0.68)';
 
                 phoneCtx.save();
@@ -2183,10 +2393,12 @@
             const guestVal = guestInput.value.trim() || 'Tamu Undangan';
             const themeObj = studioThemes[activeStudioThemeKey];
             const colorObj = studioColors[activeStudioColorKey];
+            const fontObj = studioFonts[activeStudioFontKey];
             const message =
                 `Halo JalaninAI Kendari, saya baru mencoba Interactive Studio dan tertarik memesan undangan digital dengan kombinasi:\n` +
                 `• Tema: *${themeObj.label}*\n` +
                 `• Warna: *${colorObj.label}*\n` +
+                `• Gaya Font: *${fontObj.label}*\n` +
                 `• Nama Mempelai/Acara: *${coupleVal}*\n` +
                 `• Contoh Nama Tamu: *${guestVal}*\n\n` +
                 `Mohon info langkah pemesanan selanjutnya ya!`;
@@ -2205,7 +2417,7 @@
         }
 
         /* -------------------------------------------------------------------
-           3. AMBIENT GLOWING PARTICLES BEHIND GLASS CARDS (z-[2])
+           3. AMBIENT WARM GLOWING PARTICLES BEHIND GLASS CARDS (z-[2])
         ------------------------------------------------------------------- */
         const bgCanvas = document.getElementById('bg-particles-canvas');
         const bgCtx = bgCanvas.getContext('2d');
@@ -2230,7 +2442,7 @@
                 this.driftX = (Math.random() - 0.5) * 0.25;
                 this.phase = Math.random() * Math.PI * 2;
                 this.alpha = Math.random() * 0.4 + 0.2;
-                const colors = ['#00E6FF', '#0066FF', '#7A3BFF', '#F8FAFF'];
+                const colors = ['#F5C482', '#F3B4B8', '#00E6FF', '#F8FAFF'];
                 this.color = colors[Math.floor(Math.random() * colors.length)];
             }
             update() {
@@ -2283,6 +2495,7 @@
             });
         }
 
+        renderStudioPhonePreview();
         window.addEventListener('scroll', checkReveal, { passive: true });
         window.onload = function () {
             animateParticles();
