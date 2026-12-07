@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>JalaninAI Kendari — Jasa Undangan Pernikahan Digital Modern &amp; Mewah</title>
+    <title>JalaninAI Kendari — Where Beautiful Moments Begin.</title>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -158,7 +158,7 @@
         }
 
         .text-jalanin-gradient {
-            background: linear-gradient(120deg, #F8FAFF 0%, #00E6FF 42%, #7A3BFF 85%, #F8FAFF 100%);
+            background: linear-gradient(120deg, #F8FAFF 0%, #00E6FF 45%, #B892FF 88%, #F8FAFF 100%);
             color: transparent;
             -webkit-background-clip: text;
             background-clip: text;
@@ -195,7 +195,7 @@
             box-shadow: 0 16px 32px rgba(4, 38, 20, 0.65), 0 0 24px rgba(34, 197, 94, 0.35);
         }
 
-        /* Seamless blend for JalaninAI PNG logo over dark/blue surfaces */
+        /* Seamless blend for JalaninAI PNG logo with transparent container */
         .logo-jalaninai-blend {
             mix-blend-mode: screen;
             background: transparent;
@@ -338,13 +338,13 @@
     <canvas id="bg-particles-canvas" class="fixed inset-0 w-full h-full pointer-events-none touch-none z-[2]"></canvas>
 
     <!-- =====================================================================
-         2. STICKY NAVBAR WITH OFFICIAL JALANINAI LOGO & 3D RIBBON FALLBACK
+         2. FIXED TOP NAVIGATION BAR (PINNED TO VIEWPORT WHILE SCROLLING)
     ====================================================================== -->
-    <nav class="sticky top-0 z-40 px-4 sm:px-6 pt-3 pb-2">
-        <div class="max-w-6xl mx-auto ai-glass-card rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between">
-            <!-- Official JalaninAI Logo + Wordmark -->
+    <nav class="fixed top-0 inset-x-0 z-40 px-4 sm:px-6 pt-3 sm:pt-4 pb-2 pointer-events-none">
+        <div class="max-w-6xl mx-auto ai-glass-card rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between pointer-events-auto">
+            <!-- Official JalaninAI Logo + Wordmark + Matching Tagline -->
             <a href="#" class="flex items-center gap-3 group">
-                <div class="w-10 h-10 flex items-center justify-center group-hover:scale-105 transition-transform overflow-visible">
+                <div class="w-10 h-10 flex items-center justify-center group-hover:scale-105 transition-transform overflow-visible bg-transparent">
                     <img src="https://github.com/Evanchris-design/aset-logo/blob/main/Logo%20Pita%20Neon%20Biru%20dan%20Ungu.png?raw=true"
                          alt="Logo JalaninAI"
                          class="logo-jalaninai-blend w-9 h-9 object-contain"
@@ -376,7 +376,7 @@
                         <span class="font-extrabold text-lg sm:text-xl text-cyanGlow">AI</span>
                     </div>
                     <span class="text-[9px] sm:text-[10px] font-medium tracking-wider text-cyanGlow/85 block mt-0.5">
-                        Explore &bull; Learn &bull; Grow with AI
+                        Where Beautiful Moments Begin.
                     </span>
                 </div>
             </a>
@@ -404,7 +404,7 @@
         </div>
 
         <!-- Mobile Navigation Drawer -->
-        <div id="mobile-menu-drawer" class="hidden lg:hidden max-w-6xl mx-auto mt-2 ai-glass-card rounded-3xl p-5 space-y-2.5 text-center">
+        <div id="mobile-menu-drawer" class="hidden lg:hidden max-w-6xl mx-auto mt-2 ai-glass-card rounded-3xl p-5 space-y-2.5 text-center pointer-events-auto">
             <a href="#keunggulan-ai" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-cyanGlow">Keunggulan Teknologi AI</a>
             <a href="#studio-customizer" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-cyanGlow">Interactive Studio Kustom</a>
             <a href="#paket-harga" onclick="closeMobileMenu()" class="block py-2 text-xs font-semibold uppercase tracking-widest text-lightNeutral hover:text-cyanGlow">Paket &amp; Harga Kendari</a>
@@ -414,10 +414,10 @@
     </nav>
 
     <!-- =====================================================================
-         3. HERO SECTION — JALANINAI DIGITAL WEDDING INVITATION ATELIER KENDARI
+         3. HERO SECTION — SPOTLIGHT "WHERE BEAUTIFUL MOMENTS BEGIN."
     ====================================================================== -->
-    <header class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-7 pb-14 sm:pt-12 sm:pb-18">
-        <div class="ai-glass-card rounded-[2.5rem] p-6 sm:p-12 lg:p-14 text-center relative overflow-hidden">
+    <header class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-24 pb-14 sm:pt-28 sm:pb-18">
+        <div class="ai-glass-card rounded-[2.5rem] p-6 sm:p-12 lg:p-16 text-center relative overflow-hidden">
             <svg class="absolute -top-12 -right-12 w-72 h-72 opacity-20 pointer-events-none" viewBox="0 0 200 200" fill="none">
                 <path d="M20 170 C60 90, 110 45, 185 20" stroke="#00E6FF" stroke-width="2"/>
                 <path d="M40 190 C85 110, 130 65, 195 45" stroke="#7A3BFF" stroke-width="2"/>
@@ -428,14 +428,14 @@
             </svg>
 
             <div class="relative z-10 max-w-3xl mx-auto">
-                <!-- Centered JalaninAI Brand Logo + Wordmark + Tagline -->
-                <div class="flex flex-col items-center justify-center mb-6">
-                    <div class="w-20 h-20 sm:w-24 sm:h-24 flex items-center justify-center mb-2 overflow-visible">
+                <!-- Larger Centered JalaninAI 3D Ribbon Logo + Larger Wordmark -->
+                <div class="flex flex-col items-center justify-center mb-5">
+                    <div class="w-28 h-28 sm:w-36 sm:h-36 flex items-center justify-center mb-3 overflow-visible bg-transparent">
                         <img src="https://github.com/Evanchris-design/aset-logo/blob/main/Logo%20Pita%20Neon%20Biru%20dan%20Ungu.png?raw=true"
-                             alt="Logo Utama JalaninAI"
-                             class="logo-jalaninai-blend w-16 h-16 sm:w-20 sm:h-20 object-contain"
+                             alt="Logo JalaninAI"
+                             class="logo-jalaninai-blend w-24 h-24 sm:w-32 sm:h-32 object-contain"
                              onerror="this.style.display='none'; document.getElementById('hero-ribbon-fallback').classList.remove('hidden');">
-                        <svg id="hero-ribbon-fallback" class="hidden w-16 h-16 sm:w-20 sm:h-20" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Utama Pita 3D JalaninAI">
+                        <svg id="hero-ribbon-fallback" class="hidden w-24 h-24 sm:w-32 sm:h-32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Pita 3D JalaninAI">
                             <defs>
                                 <linearGradient id="heroRibbonTopGrad" x1="28" y1="8" x2="54" y2="28" gradientUnits="userSpaceOnUse">
                                     <stop offset="0%" stop-color="#00E6FF"/>
@@ -456,41 +456,24 @@
                             <path d="M29 21 C34 12, 42 9, 51 11 C46 16, 42 21, 39 24 C34 24, 30 24, 29 21 Z" fill="url(#heroRibbonTopGrad)"/>
                         </svg>
                     </div>
+
                     <div class="flex items-center tracking-tight leading-none">
-                        <span class="font-bold text-2xl sm:text-3xl text-lightNeutral">Jalanin</span>
-                        <span class="font-extrabold text-2xl sm:text-3xl text-cyanGlow">AI</span>
+                        <span class="font-extrabold text-4xl sm:text-5xl lg:text-6xl text-lightNeutral">Jalanin</span>
+                        <span class="font-extrabold text-4xl sm:text-5xl lg:text-6xl text-cyanGlow">AI</span>
                     </div>
-                    <p class="mt-2 text-xs sm:text-sm font-semibold tracking-wider text-cyanGlow">
-                        Where Beautiful Moments Begin.
-                    </p>
                 </div>
 
-                <!-- Kendari Location Pill -->
-                <div class="inline-flex flex-wrap items-center justify-center gap-2 ai-glass-pill px-4 py-1.5 rounded-full mb-5">
-                    <span class="w-2 h-2 rounded-full bg-cyanGlow animate-pulse"></span>
-                    <span class="text-[11px] sm:text-xs font-bold tracking-wider text-cyanGlow uppercase">
-                        JalaninAI Kendari
-                    </span>
-                    <span class="text-lightNeutral/40">&bull;</span>
-                    <span class="text-[11px] sm:text-xs font-semibold text-lightNeutral/90">
-                        Kota Kendari, Sulawesi Tenggara
-                    </span>
-                </div>
-
-                <!-- Headline -->
-                <h1 class="text-3xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-lightNeutral leading-[1.15] tracking-tight">
-                    Undangan Pernikahan Digital Modern &amp; Mewah untuk Momen Spesial di <span class="text-jalanin-gradient">Kota Kendari</span>
+                <!-- Spotlight Tagline -->
+                <h1 class="text-2xl sm:text-4xl lg:text-[2.85rem] font-extrabold text-jalanin-gradient tracking-tight leading-tight mt-2">
+                    Where Beautiful Moments Begin.
                 </h1>
 
-                <!-- Brand Purpose & Value Proposition -->
-                <p class="mt-4 text-sm sm:text-base font-semibold text-cyanGlow">
-                    “Membuka peluang masa depan melalui AI.”
-                </p>
-                <p class="mt-2.5 text-sm sm:text-base font-normal text-lightNeutral/85 leading-relaxed max-w-2xl mx-auto">
-                    JalaninAI memadukan kecerdasan teknologi AI modern dengan estetika desain romantis berkelas. Hadirkan undangan digital elegan dengan animasi segel lilin 3 fase, musik instrumental 90 BPM, peta gedung di Kendari, serta link nama tamu personal tanpa batas.
+                <!-- Smaller Understated Descriptive Subline -->
+                <p class="mt-3.5 text-xs sm:text-sm font-normal text-lightNeutral/80 max-w-xl mx-auto leading-relaxed">
+                    Undangan Pernikahan Digital Modern &amp; Mewah untuk Momen Spesial di Kota Kendari
                 </p>
 
-                <!-- Hero CTA Buttons -->
+                <!-- Primary CTA Buttons -->
                 <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
                     <a href="#studio-customizer" class="btn-jalanin-primary w-full sm:w-auto px-7 py-4 rounded-full font-bold text-xs sm:text-sm tracking-wider uppercase inline-flex items-center justify-center gap-2.5">
                         <i data-lucide="sliders" class="w-4 h-4"></i>
@@ -500,26 +483,6 @@
                         <i data-lucide="message-circle" class="w-4 h-4"></i>
                         <span>Konsultasi via WhatsApp</span>
                     </a>
-                </div>
-
-                <!-- Key Metrics Bar -->
-                <div class="mt-10 pt-7 border-t border-cyanGlow/20 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
-                    <div>
-                        <p class="text-2xl sm:text-3xl font-extrabold text-cyanGlow">24 Jam</p>
-                        <p class="text-[11px] font-medium text-lightNeutral/75 uppercase tracking-wider mt-0.5">Pengerjaan Berbasis AI</p>
-                    </div>
-                    <div>
-                        <p class="text-2xl sm:text-3xl font-extrabold text-lightNeutral">Unlimited</p>
-                        <p class="text-[11px] font-medium text-lightNeutral/75 uppercase tracking-wider mt-0.5">Link Nama Tamu</p>
-                    </div>
-                    <div>
-                        <p class="text-2xl sm:text-3xl font-extrabold text-[#B892FF]">90 BPM</p>
-                        <p class="text-[11px] font-medium text-lightNeutral/75 uppercase tracking-wider mt-0.5">Piano &amp; Gitar Akustik</p>
-                    </div>
-                    <div>
-                        <p class="text-2xl sm:text-3xl font-extrabold text-cyanGlow">Kendari</p>
-                        <p class="text-[11px] font-medium text-lightNeutral/75 uppercase tracking-wider mt-0.5">Sulawesi Tenggara</p>
-                    </div>
                 </div>
             </div>
         </div>
@@ -936,20 +899,16 @@
                             <div id="phone-inner-scroll" class="mini-phone-scroll flex-1 overflow-y-auto px-4 py-6 space-y-8 text-center">
                                 <!-- 1. BORDERLESS ROMANTIC COUPLE PORTRAIT WITH LOWERED VIGNETTE FADE-OFF -->
                                 <div class="relative pt-1 pb-4">
-                                    <!-- Ambient Romantic Halo Glow Behind Portrait -->
                                     <div id="romantic-portrait-halo" class="absolute inset-x-4 top-2 h-48 rounded-full blur-2xl opacity-50 pointer-events-none" style="background: radial-gradient(circle, rgba(0, 230, 255, 0.42) 0%, transparent 72%);"></div>
 
-                                    <!-- Borderless Couple Portrait Melting Smoothly into Lower Mist -->
                                     <div class="relative h-56 w-full overflow-hidden romantic-portrait-mask">
                                         <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=85"
                                              onerror="this.src='https://placehold.co/400x520/0A1F7A/F8FAFF?text=Romantic+Couple'"
                                              alt="Potret Romantis Mempelai"
                                              class="w-full h-full object-cover object-top scale-[1.02]">
-                                        <!-- Soft Mist Vignette Layer Lowered Toward Bottom -->
                                         <div id="romantic-portrait-fog" class="absolute inset-x-0 bottom-0 h-24 romantic-portrait-mist pointer-events-none" style="background: linear-gradient(to top, rgba(4, 13, 58, 0.85), transparent);"></div>
                                     </div>
 
-                                    <!-- Floating Calligraphic Names & Couple Profiles Over Lower Misty Fade-Off -->
                                     <div class="relative z-10 -mt-12 px-2 space-y-1.5">
                                         <p class="mini-accent font-script text-xl leading-none drop-shadow">Two Souls, One Heart</p>
                                         <h4 id="mini-inner-couple-hero" class="font-serif italic text-[1.45rem] font-bold leading-tight drop-shadow">
@@ -1461,12 +1420,12 @@
     </section>
 
     <!-- =====================================================================
-         9. OFFICIAL JALANINAI FOOTER & FLOATING WHATSAPP CTA (+62 853-2851-5304)
+         9. OFFICIAL JALANINAI FOOTER & RAISED FLOATING WHATSAPP CTA (+62 853-2851-5304)
     ====================================================================== -->
-    <footer class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-14">
+    <footer class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-20">
         <div class="ai-glass-card rounded-[2.25rem] p-8 sm:p-11 text-center">
             <div class="inline-flex items-center justify-center gap-3 mb-3">
-                <div class="w-11 h-11 flex items-center justify-center overflow-visible">
+                <div class="w-11 h-11 flex items-center justify-center overflow-visible bg-transparent">
                     <img src="https://github.com/Evanchris-design/aset-logo/blob/main/Logo%20Pita%20Neon%20Biru%20dan%20Ungu.png?raw=true"
                          alt="Logo JalaninAI"
                          class="logo-jalaninai-blend w-10 h-10 object-contain"
@@ -1498,11 +1457,8 @@
                 </div>
             </div>
 
-            <p class="text-sm sm:text-base font-semibold text-lightNeutral/95 max-w-md mx-auto mt-2">
-                “Membuka peluang masa depan melalui AI.”
-            </p>
-            <p class="text-xs sm:text-sm text-lightNeutral/75 max-w-lg mx-auto mt-1.5 leading-relaxed">
-                Layanan pembuatan undangan pernikahan &amp; acara digital berbasis teknologi AI modern di Kota Kendari, Sulawesi Tenggara.
+            <p class="text-xs sm:text-sm text-lightNeutral/75 max-w-lg mx-auto mt-2 leading-relaxed">
+                Layanan pembuatan undangan pernikahan &amp; acara digital di Kota Kendari, Sulawesi Tenggara.
             </p>
 
             <div class="mt-6">
@@ -1519,8 +1475,8 @@
         </div>
     </footer>
 
-    <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/6285328515304?text=Halo%20JalaninAI%20Kendari%2C%20saya%20tertarik%20dengan%20jasa%20undangan%20digital." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp JalaninAI Kendari" title="Chat WhatsApp (+62 853-2851-5304)" class="fixed bottom-5 right-5 z-40 btn-whatsapp-ai px-4 py-3.5 rounded-full flex items-center gap-2 shadow-2xl">
+    <!-- Floating WhatsApp Button Positioned Higher Above Netlify Badge -->
+    <a href="https://wa.me/6285328515304?text=Halo%20JalaninAI%20Kendari%2C%20saya%20tertarik%20dengan%20jasa%20undangan%20digital." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp JalaninAI Kendari" title="Chat WhatsApp (+62 853-2851-5304)" class="fixed bottom-20 right-5 z-40 btn-whatsapp-ai px-4 py-3.5 rounded-full flex items-center gap-2 shadow-2xl">
         <i data-lucide="message-circle" class="w-5 h-5"></i>
         <span class="text-xs font-bold tracking-wider uppercase hidden sm:inline">Chat WA</span>
     </a>
